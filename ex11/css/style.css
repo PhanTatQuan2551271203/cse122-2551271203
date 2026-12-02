@@ -1,0 +1,79 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  line-height: 1.55;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: #192435;
+  background: #f0f3f6;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+
+body {
+  color: #e9eff9;
+  background: #101827;
+}
+.gallery {
+  max-width: 78rem;
+  margin: auto;
+  padding: 1.5rem 1rem 2rem;
+}
+header {
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+h1,
+header p {
+  margin: 0.25rem 0;
+}
+header p {
+  color: #bcc8d8;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+figure {
+  margin: 0;
+  border-radius: 10px;
+  background: #202c3b;
+  overflow: hidden;
+}
+img {
+  width: 100%;
+  height: clamp(9rem, 17vw, 15rem);
+  object-fit: cover;
+}
+figcaption {
+  padding: 0.65rem 0.85rem;
+}
+@media (max-width: 52rem) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 34rem) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

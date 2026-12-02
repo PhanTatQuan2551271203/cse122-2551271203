@@ -1,0 +1,94 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  line-height: 1.55;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: #192435;
+  background: #f0f3f6;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+
+.promotion {
+  max-width: 68rem;
+  margin: 2rem auto;
+  width: calc(100% - 2rem);
+  background: #fff;
+  box-shadow: 0 8px 25px #16213122;
+}
+header {
+  text-align: center;
+}
+h1 {
+  margin: 0;
+  padding: 0.7rem;
+  background: #c8102e;
+  color: #fff;
+  font-size: clamp(1.25rem, 4vw, 2rem);
+}
+header p {
+  margin: 0;
+  padding: 0.4rem;
+  background: #fbe3e8;
+  color: #a6112b;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  padding: 1.25rem;
+}
+.details {
+  padding-right: 1rem;
+  border-right: 1px solid #ead7db;
+}
+.prizes {
+  display: flow-root;
+  padding-left: 1rem;
+}
+img {
+  float: right;
+  width: 40%;
+  margin: 0 0 1rem 1rem;
+}
+h2 {
+  margin-top: 0.4rem;
+  color: #ae1530;
+  font-size: 1.1rem;
+}
+ul {
+  padding-left: 1.35rem;
+}
+@media (max-width: 38rem) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  .details {
+    border: 0;
+    padding-right: 0;
+  }
+  .prizes {
+    padding: 1rem 0 0;
+    border-top: 1px solid #ead7db;
+  }
+}

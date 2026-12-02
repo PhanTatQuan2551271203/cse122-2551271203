@@ -1,0 +1,93 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  line-height: 1.55;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  background: #eef3f8;
+  color: #202f3d;
+  font-family: "Times New Roman", "Liberation Serif", serif;
+}
+.news {
+  width: min(calc(100% - 1.5rem), 72rem);
+  margin: 1rem auto;
+  padding: 1rem;
+  background: #fff;
+}
+h1 {
+  margin: 0 0 1rem;
+  color: #1668c1;
+  border-bottom: 2px solid #b8d3ec;
+}
+.columns {
+  display: grid;
+  grid-template-columns: minmax(9rem, 1fr) 4fr;
+  gap: 1.25rem;
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+nav a {
+  display: block;
+  padding: 0.25rem 0;
+}
+a,
+h3 {
+  color: #125da9;
+}
+section + section {
+  border-top: 1px solid #d5e1ec;
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+}
+h2 {
+  margin: 0;
+  padding: 0.4rem 0.75rem;
+  border-radius: 4px;
+  color: #fff;
+  background: #1668c1;
+  font-size: 1.2rem;
+}
+.story {
+  display: grid;
+  grid-template-columns: 1fr minmax(5rem, 24%);
+  gap: 1rem;
+  align-items: start;
+  margin-top: 1rem;
+}
+.story h3,
+.story p {
+  margin: 0 0 0.35rem;
+}
+.story a {
+  display: block;
+  text-align: right;
+}
+.story img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+}
+@media (max-width: 36rem) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.9rem;
+  }
+}

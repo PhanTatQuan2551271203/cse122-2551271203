@@ -1,0 +1,73 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  line-height: 1.55;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  font-family: "Times New Roman", "Liberation Serif", serif;
+}
+.flowers {
+  max-width: 60rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+h1 {
+  color: #ad1457;
+  text-align: center;
+  font-size: clamp(1.55rem, 4vw, 2.35rem);
+}
+.columns {
+  display: grid;
+  grid-template-columns: minmax(7rem, 1fr) 3fr;
+  gap: clamp(1rem, 5vw, 4rem);
+  align-items: center;
+}
+img {
+  width: 100%;
+  max-width: 15rem;
+  margin: auto;
+}
+h2 {
+  display: inline-block;
+  margin: 0;
+  padding: 0.15rem 0.6rem;
+  background: #f8bbd0;
+  font-size: 1.125rem;
+}
+li + li {
+  margin-top: 0.3rem;
+}
+.square-list {
+  list-style: square;
+}
+.circle-list {
+  list-style: circle;
+}
+a {
+  color: #164abb;
+}
+footer {
+  margin-top: 1.5rem;
+  text-align: right;
+}
+@media (max-width: 34rem) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  img {
+    width: 8rem;
+  }
+  footer {
+    text-align: left;
+  }
+}

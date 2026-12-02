@@ -1,0 +1,115 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  line-height: 1.55;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: #192435;
+  background: #f0f3f6;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+
+.panel {
+  width: min(calc(100% - 2rem), 48rem);
+  margin: clamp(1rem, 6vw, 4rem) auto;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px #0f172a18;
+}
+.panel header {
+  padding: 1.25rem 1.5rem;
+}
+.panel header h1,
+.panel header p {
+  margin: 0;
+}
+.panel header h1 {
+  font-size: clamp(1.35rem, 4vw, 1.85rem);
+}
+
+.field {
+  min-width: 0;
+  display: grid;
+  gap: 0.3rem;
+  align-content: start;
+}
+.field > label {
+  font-weight: 650;
+}
+.field > :is(input, select, textarea) {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid #b7c2cf;
+  border-radius: 6px;
+  background: #fff;
+  color: #192435;
+}
+textarea {
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.actions button {
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: 6px;
+  font-weight: 650;
+}
+
+header {
+  background: #0f766e;
+  color: #fff;
+}
+form {
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.wide {
+  grid-column: 1 / -1;
+}
+[type='submit'] {
+  background: #0f766e;
+  color: #fff;
+}
+[type='reset'] {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+#form-status {
+  margin: 0;
+  color: #0f6659;
+}
+#form-status:empty {
+  display: none;
+}
+@media (max-width: 36rem) {
+  form {
+    grid-template-columns: 1fr;
+  }
+}

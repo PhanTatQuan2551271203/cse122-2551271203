@@ -1,0 +1,71 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  line-height: 1.55;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  min-height: 100vh;
+  padding: clamp(1rem, 4vw, 3rem);
+  font-family: "Times New Roman", "Liberation Serif", serif;
+  background: linear-gradient(#80c7dc, #075176);
+  color: #153546;
+}
+.bay {
+  display: flow-root;
+  margin: auto;
+  max-width: 74rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: #f5fbff;
+  border-radius: 12px;
+}
+h1 {
+  margin: 0 0 1rem;
+  padding: 0.4rem;
+  border-radius: 6px;
+  background: #145574;
+  color: #fff;
+  text-align: center;
+  font-size: clamp(1.55rem, 4vw, 2.45rem);
+}
+.intro {
+  background: #0d3954;
+  color: #fff;
+  font-style: italic;
+  padding: 1rem;
+  border-radius: 8px;
+}
+img {
+  float: right;
+  width: 34%;
+  margin: 0 0 1rem 1.25rem;
+  border-radius: 9px;
+}
+.description {
+  text-align: justify;
+  font-size: 1.1rem;
+}
+.description::first-letter {
+  float: left;
+  margin: 0.06em 0.11em 0 0;
+  color: #115479;
+  font-weight: bold;
+  font-size: 2.8em;
+  line-height: 0.9;
+}
+@media (max-width: 36rem) {
+  img {
+    float: none;
+    width: 100%;
+    margin: 0 0 1rem;
+  }
+}
