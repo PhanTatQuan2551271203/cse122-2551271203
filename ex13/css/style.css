@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; --page: #eee; --surface: #fff; --text: #333; --red: #c62828; --focus: #ff9800; --shadow: #0003; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 16px; background: var(--page); color: var(--text); }
+.app { width: min(100%, 720px); text-align: center; }
+h1 { font: 600 22px Arial, sans-serif; margin: 0 0 18px; }
+.clock { background: #000; border-radius: 16px; padding: clamp(18px, 5vw, 36px) 8px; box-shadow: 0 8px 24px var(--shadow); }
+.digits { display: flex; justify-content: center; align-items: center; gap: clamp(2px, 1vw, 8px); }
+.digits img { display: block; height: 52px; width: auto; max-width: 11%; object-fit: contain; }
+.greeting { margin: 24px auto 0; padding: 18px; background: var(--surface); border-radius: 12px; color: var(--red); font-size: clamp(24px, 5vw, 38px); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 420px) { .clock { padding-inline: 4px; } .digits { gap: 0; } .digits img { max-width: 12%; height: 42px; } }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --page: #17191d; --surface: #23272d; --text: #f1f3f5; --shadow: #0008; --focus: #ffd166; } }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
