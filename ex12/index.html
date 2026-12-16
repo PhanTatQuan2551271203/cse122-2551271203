@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 12 – In lịch ngày tháng năm</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <h1 class="sr-only">Ứng dụng in lịch</h1>
+    <section class="calendar" aria-label="Tờ lịch" aria-live="polite">
+      <div id="year" class="year"></div>
+      <div id="month" class="month"></div>
+      <div id="day" class="day"></div>
+      <div id="weekday" class="weekday"></div>
+    </section>
+    <p id="greeting" class="greeting"></p>
+    <form id="date-form" class="date-form">
+      <label>Ngày <input id="input-day" type="number" min="1" max="31" required></label>
+      <label>Tháng <input id="input-month" type="number" min="1" max="12" required></label>
+      <label>Năm <input id="input-year" type="number" min="1" max="9999" required></label>
+      <button type="submit">In lịch</button>
+    </form>
+    <p id="error" class="error" role="alert"></p>
+  </main>
+</body>
+</html>
