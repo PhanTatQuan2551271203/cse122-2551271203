@@ -1,0 +1,91 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  --page-bg: #f5f6fb;
+  --surface: #fff;
+  --text: #111827;
+  --muted: #6b7280;
+  --muted-complete: #9ca3af;
+  --border: #ede9fe;
+  --input-border: #ddd6fe;
+  --focus: #a78bfa;
+  --purple: #6d28d9;
+  --purple-hover: #5b21b6;
+  --purple-soft: #ede9fe;
+  --danger: #b91c1c;
+  --danger-bg: #fde2e2;
+  --danger-hover: #fecaca;
+  --shadow: #11182716;
+  color: var(--text);
+  background: var(--page-bg);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 16px; min-height: 100vh; display: grid; place-items: center; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.todo-app { width: min(100%, 600px); background: var(--surface); border-radius: 14px; overflow: hidden; box-shadow: 0 20px 32px var(--shadow); }
+.app-header { padding: 20px 24px 18px; color: #fff; background: var(--purple); }
+h1 { margin: 0 0 4px; font-size: 23px; line-height: 1.3; }
+.app-header p { margin: 0; color: var(--purple-soft); font-size: 14px; line-height: 1.6; }
+.task-form { padding: 18px 24px; border-bottom: 1px solid var(--border); }
+.input-group { display: flex; gap: 10px; }
+#task-input { min-width: 0; flex: 1; border: 1px solid var(--input-border); border-radius: 8px; padding: 11px 14px; font-size: 15px; background: var(--surface); color: var(--text); }
+#task-input::placeholder { color: var(--muted); }
+#task-input[aria-invalid="true"] { border-color: #dc2626; }
+.add-button { border: 0; border-radius: 8px; background: var(--purple); color: #fff; padding: 11px 20px; font-weight: 600; }
+.add-button:hover { background: var(--purple-hover); }
+.input-error { color: var(--danger); margin: 10px 0 0; font-size: 13px; line-height: 1.5; }
+.task-section { padding: 6px 24px 0; }
+.task-list { list-style: none; padding: 0; margin: 0; }
+.task-item { display: flex; align-items: center; gap: 12px; padding: 13px 0; border-bottom: 1px dashed var(--border); }
+.task-label { display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1; cursor: pointer; font-size: 15px; line-height: 1.5; }
+.task-checkbox { appearance: none; flex: 0 0 21px; width: 21px; height: 21px; margin: 0; border: 1.5px solid var(--focus); border-radius: 5px; background: var(--surface); cursor: pointer; display: grid; place-content: center; }
+.task-checkbox:checked { background: var(--purple); border-color: var(--purple); }
+.task-checkbox:checked::after { content: "✓"; font-size: 15px; font-weight: bold; color: #fff; }
+.task-text { overflow-wrap: anywhere; }
+.task-item.is-complete .task-text { color: var(--muted-complete); text-decoration: line-through; }
+.delete-button { flex-shrink: 0; border: 0; border-radius: 7px; color: var(--danger); background: var(--danger-bg); padding: 6px 12px; font-size: 14px; }
+.delete-button:hover { background: var(--danger-hover); }
+.app-footer { padding: 24px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.app-footer p { margin: 0; }
+.storage-note { margin-top: 10px !important; font-size: 12px; }
+.empty-message { padding: 24px 0 4px; color: var(--muted); text-align: center; font-size: 14px; line-height: 1.6; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.noscript-message { padding: 0 24px 20px; color: var(--danger); }
+[hidden] { display: none !important; }
+
+@media (max-width: 600px) {
+  body { padding: 16px 10px; }
+  .app-header, .task-form, .app-footer { padding-left: 18px; padding-right: 18px; }
+  .task-section { padding-left: 18px; padding-right: 18px; }
+  h1 { font-size: 21px; }
+  .app-header p { font-size: 13px; }
+  .add-button { padding-left: 14px; padding-right: 14px; }
+  #task-input { padding-left: 10px; font-size: 14px; }
+  .task-label { gap: 10px; font-size: 14px; }
+  .task-item { gap: 8px; }
+  .delete-button { padding: 6px 9px; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page-bg: #111827;
+    --surface: #1f2937;
+    --text: #f9fafb;
+    --muted: #cbd5e1;
+    --muted-complete: #9ca3af;
+    --border: #4c3a70;
+    --input-border: #6d5a91;
+    --focus: #c4b5fd;
+    --purple-soft: #ede9fe;
+    --danger: #fecaca;
+    --danger-bg: #7f1d1d;
+    --danger-hover: #991b1b;
+    --shadow: #00000055;
+  }
+  #task-input[aria-invalid="true"] { border-color: #f87171; }
+  .storage-note { color: var(--muted); }
+}
