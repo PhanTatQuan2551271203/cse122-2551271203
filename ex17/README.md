@@ -1,42 +1,46 @@
-# Bài 16 — Danh sách việc cần làm
+# Bài 17 — Kiểm tra biểu mẫu bằng JavaScript
 
 **Tác giả:** Phan Tat Quan — **Mã sinh viên:** 2551271203.
 
 ## Mục đích
 
-Xây dựng ứng dụng To-do bằng HTML5, CSS3 và JavaScript để thực hành sự kiện biểu mẫu, thao tác DOM, quản lý trạng thái và cập nhật số đếm.
+Tạo biểu mẫu đăng ký tài khoản và kiểm tra dữ liệu bằng JavaScript để thực hành sự kiện, biểu thức chính quy và thông báo lỗi tại từng trường.
 
 ## Yêu cầu và chức năng
 
-- Nhập công việc và thêm vào danh sách mà không tải lại trang.
-- Bấm ô đánh dấu hoặc nội dung công việc để đổi trạng thái hoàn thành; việc đã xong được gạch ngang.
-- Xoá từng công việc và cập nhật ngay số việc chưa hoàn thành.
-- Hiện thông báo khi danh sách trống; có ba công việc mẫu trong lần mở đầu tiên.
-- Lưu danh sách trong `localStorage` khi trình duyệt cho phép. Nếu lưu trữ bị chặn hoặc đầy, ứng dụng vẫn chạy trong lần mở hiện tại và hiện thông báo.
-- Giao diện responsive, hỗ trợ bàn phím và tự đổi màu theo chế độ sáng/tối của hệ thống.
+- Biểu mẫu gồm **Họ và tên**, **Email**, **Mật khẩu** và **Xác nhận mật khẩu**.
+- Kiểm tra đầy đủ dữ liệu khi bấm **Đăng ký**; đưa con trỏ tới ô sai đầu tiên.
+- Hiện thông báo lỗi màu đỏ ngay dưới ô sai, viền đỏ cho ô không hợp lệ và viền xanh kèm dấu ✓ cho ô hợp lệ.
+- Kiểm tra khi rời ô và cập nhật lại sau khi sửa ô đã tương tác. Sửa mật khẩu sẽ kiểm tra lại ô xác nhận đã tương tác.
+- Chặn gửi biểu mẫu bằng `event.preventDefault()`; dữ liệu hợp lệ sẽ hiện thông báo thành công tại trang.
+- Giao diện responsive, hỗ trợ bàn phím và màu sáng/tối theo hệ thống.
 
 ## Cách chạy
 
-Mở trực tiếp `index.html` bằng Edge, Chrome hoặc Firefox và bật JavaScript. Không cần cài thư viện, chạy máy chủ hay thực hiện bước build. Giữ nguyên các thư mục `css/` và `js/` bên cạnh tệp HTML để đường dẫn tương đối hoạt động.
+Mở trực tiếp `index.html` bằng Edge, Chrome hoặc Firefox và bật JavaScript. Không cần cài thư viện, chạy máy chủ hay thực hiện bước build. Giữ nguyên các thư mục `css/` và `js/` để các tệp được nạp qua đường dẫn tương đối.
 
-## Thao tác và kiểm tra dữ liệu
+## Thao tác và quy tắc kiểm tra
 
-1. Nhập nội dung vào ô **Việc cần làm**, sau đó bấm **Thêm** hoặc nhấn **Enter**. Nội dung được loại bỏ khoảng trắng đầu/cuối; không chấp nhận nội dung rỗng và giới hạn tối đa 200 ký tự.
-2. Bấm ô đánh dấu hoặc tên việc để hoàn thành/bỏ hoàn thành. Có thể dùng **Tab** để chọn ô đánh dấu, rồi nhấn **Space**.
-3. Bấm **Xoá** ở hàng tương ứng để bỏ việc khỏi danh sách.
-4. Theo dõi dòng **Còn N việc chưa hoàn thành** ở cuối danh sách. Khi xoá hết, ứng dụng hiện thông báo danh sách trống.
+| Trường | Điều kiện hợp lệ |
+| --- | --- |
+| Họ và tên | Không được rỗng sau khi loại bỏ khoảng trắng đầu/cuối. |
+| Email | Không rỗng; đúng mẫu gồm tên hộp thư, một dấu `@` và tên miền có phần mở rộng, ví dụ `an@example.com`. |
+| Mật khẩu | Không rỗng và có ít nhất 6 ký tự. |
+| Xác nhận mật khẩu | Không rỗng và giống chính xác mật khẩu đã nhập. |
 
-Nội dung công việc được chèn bằng `textContent`, vì vậy chuỗi có ký tự HTML vẫn được hiển thị như văn bản. Dữ liệu lưu trữ dùng khoá `cse122.ex16.tasks.v1`.
+Nhập dữ liệu rồi bấm **Đăng ký** hoặc nhấn **Enter** trong biểu mẫu. Dùng **Tab** để chuyển giữa các trường. Nếu có lỗi, sửa các ô có viền đỏ rồi thử lại. Khi tất cả hợp lệ, trang hiện thông báo kiểm tra thành công.
+
+Đây là bài thực hành kiểm tra phía trình duyệt: ứng dụng không tạo tài khoản trên máy chủ, không gửi dữ liệu ra ngoài và không lưu mật khẩu.
 
 ## Cấu trúc tệp
 
 ```text
-ex16/
-├── index.html          # Cấu trúc giao diện và biểu mẫu
+ex17/
+├── index.html          # Biểu mẫu, nhãn và vùng thông báo từng trường
 ├── css/
-│   └── style.css       # Bố cục, màu sắc, responsive và chế độ tối
+│   └── style.css       # Trạng thái lỗi/hợp lệ, responsive và chế độ tối
 ├── js/
-│   └── script.js       # Thêm/xoá/đổi trạng thái, đếm và lưu dữ liệu
+│   └── script.js       # Kiểm tra dữ liệu và xử lý sự kiện biểu mẫu
 ├── docs/
 │   └── reference.png   # Hình minh hoạ được cung cấp trong đề
 └── README.md
@@ -44,6 +48,6 @@ ex16/
 
 ## Hình tham khảo của đề bài
 
-Hình dưới đây là **hình minh hoạ được cung cấp trong đề bài** (`Bai16.png`), dùng để đối chiếu bố cục và màu sắc; đây không phải ảnh chụp kết quả chạy của ứng dụng.
+Hình dưới đây là **hình minh hoạ được cung cấp trong đề bài** (`Bai17.png`), dùng để đối chiếu cách trình bày; đây không phải ảnh chụp kết quả chạy của ứng dụng.
 
-![Hình minh hoạ Bài 16 được cung cấp trong đề bài](docs/reference.png)
+![Hình minh hoạ Bài 17 được cung cấp trong đề bài](docs/reference.png)
