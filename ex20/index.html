@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bài tập Lập trình Web CSE.TLU">
+  <title>Bài 20 · CSS Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="app"><h1>Special For You</h1><section class="frame"><svg width="0" height="0" aria-hidden="true"><filter id="wave"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="2" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="18"/></filter></svg><img id="rose" src="assets/hoahong.gif" alt="Hoa hồng"><div class="controls"><button type="button" data-effect="none">Normal</button><button type="button" data-effect="gray">Gray</button><button type="button" data-effect="xray">Xray</button><button type="button" data-effect="invert">Invert</button><button type="button" data-effect="fliph">FlipH</button><button type="button" data-effect="flipv">FlipV</button><button type="button" data-effect="glow">Glow</button><button type="button" data-effect="shadow">Shadow</button><button type="button" data-effect="bold-shadow">Bold Shadow</button><button type="button" data-effect="dropshadow">DropShadow</button><button type="button" data-effect="blur">Blur</button><button type="button" data-effect="wave">Wave</button><button type="button" data-effect="mask">Mask</button><button type="button" data-effect="alpha">Alpha</button></div></section></main>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
