@@ -1,15 +1,106 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Bài tập Lập trình Web CSE.TLU">
-  <title>Bài 21 · Bố cục 4 vùng</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ thống bài tập Lập trình Web</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#263238;background:#fff}.layout{min-height:100vh;display:grid;grid-template-rows:auto 1fr auto;grid-template-columns:200px minmax(0,1fr) 160px;grid-template-areas:'banner banner banner' 'side main ads' 'footer footer footer'}.banner{grid-area:banner;padding:22px 28px;background:#c62828 url('assets/Nen_banner.jpg') center/cover;color:#fff;display:flex;align-items:center;gap:16px}.banner img{height:56px}.banner h1{font-size:clamp(1.3rem,3vw,2.2rem)}.side{grid-area:side;background:#8e0000;color:#fff;padding:15px}.side a{display:block;color:#fff;text-decoration:none;padding:10px;border-radius:6px}.side a:hover{background:#c62828}.main{grid-area:main;padding:25px;background:#fff}.submenu{background:#ffe082;border-radius:10px;padding:16px;margin-bottom:20px}.submenu a{color:#4e342e;margin-right:18px;font-weight:bold}.ads{grid-area:ads;background:#c62828;padding:12px}.ads img{width:100%;display:block;margin-bottom:15px}.footer{grid-area:footer;background:#263238;color:#fff;text-align:center;padding:14px}@media(max-width:760px){.layout{grid-template-columns:1fr;grid-template-areas:'banner' 'side' 'main' 'ads' 'footer'}.side{display:flex;flex-wrap:wrap;gap:5px}.side a{flex:1 1 180px}.ads{display:flex;gap:10px}.ads img{width:50%;object-fit:cover;margin:0}}
-</style><div class="layout"><header class="banner"><img src="assets/LogoTT.gif" alt="Logo"><h1>Hệ thống bài tập Lập trình Web</h1></header><nav class="side" aria-label="Menu chính"><a href="#html">Ngôn ngữ HTML</a><a href="#js">Ngôn ngữ JavaScript</a><a href="#objects">Các đối tượng trong JavaScript</a><a href="#css">CSS và bố cục hiện đại</a></nav><main class="main"><nav class="submenu"><a href="#html">Cơ bản</a><a href="#js">Nâng cao</a><a href="#css">Thực hành</a></nav><h2 id="html">Lập trình Web hiện đại</h2><p>HTML tạo cấu trúc ngữ nghĩa, CSS tạo bố cục và JavaScript mang lại tương tác cho trang web. Kết hợp ba công nghệ giúp xây dựng trải nghiệm responsive trên mọi thiết bị.</p><h3 id="js">Nội dung chính</h3><p>Hãy luyện tập từng bài, kiểm tra trên màn hình lớn và điện thoại, sau đó ghi lại những thay đổi bằng các commit có thông điệp rõ ràng.</p></main><aside class="ads" aria-label="Quảng cáo"><img src="assets/Qcao01.gif" alt="Quảng cáo 1"><img src="assets/Qcao02.gif" alt="Quảng cáo 2"></aside><footer class="footer">© CSE.TLU · Lập trình Web</footer></div>
+    <div class="bo-cuc">
+        <header class="banner">
+            <img src="images/LogoTT.gif" alt="Logo Trung tâm Tin học">
+            <h1>Hệ thống bài tập Lập trình Web</h1>
+        </header>
+
+        <nav class="menu" aria-label="Menu chính">
+            <ul>
+                <li><a href="#html">Ngôn ngữ HTML</a></li>
+                <li><a href="#javascript">Ngôn ngữ JavaScript</a></li>
+                <li><a href="#doi-tuong">Các đối tượng trong JavaScript</a></li>
+                <li><a href="#css">CSS và bố cục hiện đại</a></li>
+            </ul>
+        </nav>
+
+        <main class="noi-dung">
+            <section class="chu-de" id="html">
+                <h2>Bài tập HTML cơ bản</h2>
+                <nav class="menu-con" aria-label="Menu bài tập">
+                    <ul>
+                        <li><a href="#dao-chuoi">Đảo chuỗi</a></li>
+                        <li><a href="#phan-tich">Phân tích chuỗi</a></li>
+                        <li><a href="#tim-thay">Tìm và thay thế</a></li>
+                    </ul>
+                </nav>
+                <div class="khung-noi-dung">
+                    <p>Thiết kế trang web có nội dung như sau:</p>
+                    <div class="loi-chao">
+                        Trung Tâm Tin học – ĐH KHTN<br>
+                        Chào mừng các bạn đến với ngôn ngữ HTML
+                    </div>
+                </div>
+            </section>
+
+            <section class="chu-de" id="javascript">
+                <h2>Ngôn ngữ JavaScript</h2>
+                <nav class="menu-con" aria-label="Bài tập JavaScript">
+                    <ul>
+                        <li><a href="#dao-chuoi">Đảo chuỗi</a></li>
+                        <li><a href="#phan-tich">Phân tích chuỗi</a></li>
+                        <li><a href="#tim-thay">Tìm và thay thế</a></li>
+                    </ul>
+                </nav>
+                <div class="khung-noi-dung">
+                    <p>JavaScript giúp trang web xử lý dữ liệu và tương tác với người dùng. Hãy lựa chọn bài tập trong menu con để tìm hiểu thêm.</p>
+                </div>
+            </section>
+
+            <section class="chu-de" id="doi-tuong">
+                <h2>Các đối tượng trong JavaScript</h2>
+                <div class="khung-noi-dung">
+                    <p>Tìm hiểu các đối tượng String, Array, Date và Math để xử lý chuỗi, danh sách, ngày giờ và các phép tính.</p>
+                </div>
+            </section>
+
+            <section class="chu-de" id="css">
+                <h2>CSS và bố cục hiện đại</h2>
+                <div class="khung-noi-dung">
+                    <p>Sử dụng CSS Grid, Flexbox và Media Query để xây dựng trang web có bố cục linh hoạt trên nhiều kích thước màn hình.</p>
+                </div>
+            </section>
+
+            <section class="chu-de" id="dao-chuoi">
+                <h2>Đảo chuỗi</h2>
+                <div class="khung-noi-dung">
+                    <p>Đảo ngược thứ tự các ký tự trong một chuỗi bằng JavaScript.</p>
+                    <p>Gợi ý: sử dụng split(), reverse() và join().</p>
+                    <a href="#html">Quay lại bài tập HTML</a>
+                </div>
+            </section>
+
+            <section class="chu-de" id="phan-tich">
+                <h2>Phân tích chuỗi</h2>
+                <div class="khung-noi-dung">
+                    <p>Đếm số ký tự, số từ và tìm vị trí xuất hiện của một ký tự trong chuỗi.</p>
+                    <p>Gợi ý: sử dụng length, split() và indexOf().</p>
+                    <a href="#html">Quay lại bài tập HTML</a>
+                </div>
+            </section>
+
+            <section class="chu-de" id="tim-thay">
+                <h2>Tìm và thay thế</h2>
+                <div class="khung-noi-dung">
+                    <p>Tìm một đoạn văn bản trong chuỗi và thay thế bằng nội dung mới.</p>
+                    <p>Gợi ý: sử dụng replace() hoặc replaceAll().</p>
+                    <a href="#html">Quay lại bài tập HTML</a>
+                </div>
+            </section>
+        </main>
+
+        <aside class="quang-cao" aria-label="Quảng cáo">
+            <img src="images/Qcao01.gif" alt="Quảng cáo 1">
+            <img src="images/Qcao02.gif" alt="Quảng cáo 2">
+        </aside>
+    </div>
 </body>
 </html>
