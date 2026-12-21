@@ -1,0 +1,199 @@
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1e293b;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.bang-gia {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 34px 16px 40px;
+}
+
+.tieu-de {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tieu-de h1 {
+    font-size: 30px;
+    line-height: 1.3;
+    margin: 0 0 6px;
+}
+
+.tieu-de p {
+    color: #64748b;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Bố cục 3 cột, thẻ cao bằng nhau. */
+.plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.plan {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    text-align: center;
+    padding: 25px 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(30, 41, 59, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan .nhan {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 999px;
+    background-color: #eef2ff;
+    color: #4338ca;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.plan h2 {
+    font-size: 20px;
+    margin: 12px 0 5px;
+}
+
+.gia {
+    margin: 0;
+    color: #64748b;
+    line-height: 1.2;
+    font-size: 14px;
+}
+
+.gia strong {
+    font-size: 38px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.quyen-loi {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 24px;
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.quyen-loi li {
+    padding: 4px 0;
+}
+
+.nut {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    border-radius: 8px;
+    color: #334155;
+    background-color: #f1f5f9;
+    font: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.nut:hover {
+    background-color: #e2e8f0;
+}
+
+.nut:focus-visible {
+    outline: 2px solid #4f46e5;
+    outline-offset: 3px;
+}
+
+/* Gói Pro luôn nổi bật ở giữa. */
+.plan.hot {
+    border: 2px solid #4f46e5;
+    transform: translateY(-10px);
+    box-shadow: 0 14px 35px rgba(79, 70, 229, 0.22);
+}
+
+.plan:hover {
+    box-shadow: 0 12px 30px rgba(30, 41, 59, 0.13);
+    transform: translateY(-4px);
+}
+
+.plan.hot:hover {
+    transform: translateY(-14px);
+    box-shadow: 0 18px 40px rgba(79, 70, 229, 0.26);
+}
+
+.plan.hot .nut {
+    color: #fff;
+    background-color: #4f46e5;
+}
+
+.plan.hot .nut:hover {
+    background-color: #4338ca;
+}
+
+.thong-bao {
+    width: min(400px, calc(100% - 32px));
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background-color: #fff;
+    color: #1e293b;
+    box-shadow: 0 12px 32px rgba(30, 41, 59, 0.2);
+    text-align: center;
+    line-height: 1.5;
+}
+
+.thong-bao h2 {
+    margin: 0 0 8px;
+    color: #4338ca;
+}
+
+.thong-bao::backdrop {
+    background-color: rgba(15, 23, 42, 0.3);
+}
+
+@media (max-width: 768px) {
+    .plans {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin: 0 auto;
+    }
+
+    .plan.hot,
+    .plan:hover,
+    .plan.hot:hover {
+        transform: none;
+    }
+
+    .tieu-de h1 {
+        font-size: 25px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .plan,
+    .nut {
+        transition: none;
+    }
+}
