@@ -24,19 +24,7 @@ body {
     grid-template-rows: auto 1fr;
 }
 
-.banner {
-    grid-area: banner;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    min-height: 74px;
-    padding: 10px 22px;
-    background-color: #C62828;
-    background-image: linear-gradient(rgba(198, 40, 40, 0.96), rgba(198, 40, 40, 0.96)),
-                      url("../images/Nen_banner.jpg");
-    background-size: cover;
-    background-position: center;
-    color: white;
+
 }
 
 .banner img {
