@@ -1,0 +1,90 @@
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #222;
+    background-color: #fff;
+    font-family: "Times New Roman", "Liberation Serif", serif;
+    font-size: 18px;
+    line-height: 1.75;
+}
+
+.dia-danh {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    align-items: start;
+    gap: 28px;
+    margin: 0 auto;
+    max-width: 1300px;
+    padding: 32px 16px;
+}
+
+.anh-dia-danh {
+    margin: 0;
+}
+
+.anh-dia-danh img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+}
+
+.bai-viet {
+    min-width: 0;
+}
+
+h1 {
+    margin: 0 0 14px;
+    color: #C9A227;
+    font-size: 28px;
+    line-height: 1.25;
+    text-shadow: 1px 1px 0 #fff, 3px 3px 4px rgba(0, 0, 0, 0.25);
+}
+
+.noi-dung {
+    padding: 20px;
+    border: 2px dashed #E07B00;
+    border-radius: 8px;
+}
+
+.noi-dung p {
+    margin: 0 0 18px;
+    text-align: justify;
+}
+
+.noi-dung p:last-child {
+    margin-bottom: 0;
+}
+
+.noi-dung strong {
+    color: #C62828;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .dia-danh {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 20px 16px;
+    }
+
+    .anh-dia-danh {
+        max-width: 500px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .noi-dung {
+        padding: 16px;
+    }
+}
