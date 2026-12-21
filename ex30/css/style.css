@@ -1,0 +1,295 @@
+/* Giao diện Dashboard và các kiểu dự phòng khi CDN không tải. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f6f8;
+    color: #212529;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+body > .container-fluid {
+    width: 100%;
+    padding: 0;
+}
+
+.dashboard {
+    display: flex;
+    flex-wrap: nowrap;
+    min-height: 100vh;
+    margin: 0;
+    gap: 0;
+}
+
+/* Sidebar cố định chiều rộng trên máy tính. */
+.sidebar {
+    width: 230px;
+    flex: 0 0 230px;
+    padding: 1rem;
+    background: #171c1f;
+    color: #fff;
+}
+
+.sidebar h5 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0;
+    padding: 0 0 .5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, .3);
+}
+
+.sidebar .nav {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: .25rem;
+    padding: 0;
+    margin: 1rem 0 0;
+}
+
+.sidebar .nav-link {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: flex-start;
+    padding: .6rem .85rem;
+    border-radius: .5rem;
+    text-decoration: none;
+    color: rgba(255, 255, 255, .6);
+}
+
+.sidebar .nav-link.active {
+    background: #0788ef;
+    color: #fff;
+}
+
+.sidebar .nav-link:not(.active):hover {
+    background: rgba(255, 255, 255, .08);
+    color: white;
+}
+
+/* Nội dung chính tự co giãn theo kích thước màn hình. */
+.dashboard-main {
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+    padding: 1.5rem;
+}
+
+.dashboard-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: .75rem;
+    margin-bottom: 1.5rem;
+}
+
+.dashboard-header h3 {
+    font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+    line-height: 1.25;
+    font-weight: 700;
+    margin: 0;
+}
+
+.dashboard-header .btn-solid {
+    display: inline-block;
+    padding: .45rem .75rem;
+    border: 0;
+    border-radius: .375rem;
+    background: #0788ef;
+    color: #fff;
+    font-family: inherit;
+    font-size: .875rem;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.dashboard-header .btn-solid:hover {
+    background: #0875cf;
+}
+
+/* Lưới 4 thẻ chỉ số tại breakpoint md. */
+.stat-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin: 0 0 1.5rem;
+}
+
+.stat-grid > div {
+    width: auto;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.dashboard-main .card {
+    background: #fff;
+    border: 0;
+    border-radius: .75rem;
+    overflow: hidden;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075);
+}
+
+.stat-card {
+    height: 100%;
+}
+
+.stat-card .card-body {
+    padding: 1.25rem;
+}
+
+.stat-card .text-sm {
+    font-size: .875rem;
+    color: #656b71;
+}
+
+.stat-card h3 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin: .35rem 0 .9rem;
+    font-weight: 700;
+}
+
+.stat-card .fg-primary {
+    color: #0875cf;
+}
+
+.stat-card .fg-success {
+    color: #009c50;
+}
+
+.stat-card .fg-warning {
+    color: #a77c00;
+}
+
+.stat-card .fg-danger {
+    color: #dc2343;
+}
+
+/* Chiều cao thanh tiến độ đúng theo yêu cầu: 6px. */
+.progress {
+    --bs-progress-height: 6px;
+}
+
+.stat-card .progress {
+    display: flex;
+    height: var(--bs-progress-height);
+    overflow: hidden;
+    background: #e9ecef;
+    border-radius: 50rem;
+}
+
+.stat-card .progress-bar {
+    height: 100%;
+}
+
+.theme-primary {
+    background-color: #0788ef;
+    color: #fff;
+}
+
+.theme-success {
+    background-color: #00ad59;
+    color: #fff;
+}
+
+.theme-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.theme-danger {
+    background-color: #ed2345;
+    color: #fff;
+}
+
+.theme-info {
+    background-color: #0dcaf0;
+    color: #12343c;
+}
+
+/* Danh sách tiến độ theo chương. */
+.chapter-card .card-header {
+    padding: .65rem 1rem;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    background: #fff;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.chapter-card .list-group {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    border: 0;
+}
+
+.chapter-card .list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .75rem;
+    padding: .6rem 1rem;
+    border: 0;
+    border-bottom: 1px solid #dee2e6;
+    background: #fff;
+}
+
+.chapter-card .list-group-item:last-child {
+    border-bottom: 0;
+}
+
+.chapter-card .badge {
+    display: inline-block;
+    border-radius: 50rem;
+    padding: .35em .75em;
+    white-space: nowrap;
+    font-weight: 700;
+    font-size: .75rem;
+    line-height: 1.2;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #0d6efd;
+    outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+    .stat-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .stat-card .card-body {
+        padding: .8rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex: 0 0 auto;
+    }
+
+    .dashboard-main {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .chapter-card .list-group-item {
+        flex-wrap: wrap;
+    }
+}
