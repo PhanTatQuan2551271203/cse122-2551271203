@@ -1,0 +1,268 @@
+@charset "UTF-8";
+
+/* Tinh chỉnh giao diện và dự phòng các lớp cần thiết khi CDN không tải. */
+* {
+    box-sizing: border-box;
+}
+
+body.bg-1 {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f5f7;
+    color: #212529;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 16px;
+}
+
+.bg-primary { background-color: #0d6efd; }
+.bg-white { background-color: #fff; }
+.bg-black { background-color: #000; }
+.fg-white { color: #fff; }
+.fg-3 { color: #6c757d; }
+.fw-bold { font-weight: 700; }
+.fs-3xl { font-size: 2.5rem; }
+.mb-0 { margin-bottom: 0; }
+.mb-7 { margin-bottom: 24px; }
+.mt-7 { margin-top: 24px; }
+.p-7 { padding: 24px; }
+.py-7 { padding-block: 24px; }
+.py-5 { padding-block: 16px; }
+.rounded-5 { border-radius: 8px; }
+.shadow-sm { box-shadow: 0 2px 5px rgba(0, 0, 0, 0.09); }
+.text-center { text-align: center; }
+.h-100 { height: 100%; }
+.align-self-start { align-self: flex-start; }
+
+.navbar {
+    padding: 8px 0;
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.navbar > .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.navbar-brand {
+    color: #fff;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.navbar-toggler {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 6px;
+    padding: 7px 9px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.navbar-toggler-icon {
+    display: block;
+    width: 23px;
+    height: 18px;
+    background: linear-gradient(#fff, #fff) top / 100% 2px no-repeat,
+                linear-gradient(#fff, #fff) center / 100% 2px no-repeat,
+                linear-gradient(#fff, #fff) bottom / 100% 2px no-repeat;
+}
+
+.navbar #menu.drawer {
+    position: fixed;
+    inset: 0 0 0 auto;
+    margin: 0 0 0 auto;
+    padding: 20px;
+    width: min(320px, 90vw);
+    height: 100%;
+    max-height: 100%;
+    max-width: none;
+    background-color: #0d6efd;
+    color: #fff;
+    border: none;
+    overflow: auto;
+}
+
+.navbar #menu.drawer:not([open]) { display: none; }
+.navbar #menu.drawer[open] { display: block; }
+.navbar #menu::backdrop { background: rgba(0, 0, 0, 0.45); }
+
+.drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.drawer-title { margin: 0; font-size: 20px; }
+
+.btn-close {
+    width: 32px;
+    height: 32px;
+    border: 0;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-close::before {
+    content: "×";
+    font-size: 25px;
+    line-height: 1;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-nav .nav-link {
+    display: block;
+    color: rgba(255, 255, 255, 0.72);
+    text-decoration: none;
+    padding: 5px 7px;
+    transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus-visible { color: #fff; }
+
+main.container { flex: 1; }
+
+.hero h1 {
+    line-height: 1.2;
+    margin: 0 0 6px;
+    color: #212529;
+}
+
+.hero p { margin: 0; }
+
+.row.g-7 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin: 0;
+}
+
+.row.g-7 > * { min-width: 0; padding: 0; width: 100%; }
+
+.card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #e0e3e7;
+    border-radius: 9px;
+    background: #fff;
+}
+
+.card-img-top {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-items: flex-start;
+}
+
+.card-title { font-size: 16px; margin: 0 0 8px; }
+.card-text { margin: 0 0 12px; flex: 1; }
+
+.btn.btn-outline.theme-primary {
+    display: inline-block;
+    padding: 5px 10px;
+    color: #0d6efd;
+    border: 1px solid #0d6efd;
+    border-radius: 5px;
+    background: transparent;
+    font-size: 14px;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.btn.btn-outline.theme-primary:hover,
+.btn.btn-outline.theme-primary:focus-visible {
+    color: #fff;
+    background-color: #0d6efd;
+}
+
+.chi-tiet {
+    display: none;
+    padding: 24px;
+    margin-top: 24px;
+}
+
+.chi-tiet:target { display: block; }
+.chi-tiet h2 { margin: 0; font-size: 22px; }
+.chi-tiet a { color: #0d6efd; }
+
+footer { font-size: 14px; }
+
+@media (min-width: 768px) {
+    .row.g-7 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1024px) {
+    .navbar .navbar-toggler,
+    .navbar .drawer-header { display: none; }
+
+    .navbar #menu.drawer,
+    .navbar #menu.drawer:not([open]) {
+        display: block;
+        position: static;
+        width: auto;
+        height: auto;
+        margin: 0 0 0 auto;
+        padding: 0;
+        background: transparent;
+        border: 0;
+        overflow: visible;
+    }
+
+    .navbar-nav { flex-direction: row; gap: 12px; }
+    /* Căn menu sang phải kể cả khi Bootstrap làm drawer giãn hết cột. */
+    .navbar #menu.drawer .drawer-body {
+        display: flex !important;
+        justify-content: flex-end !important;
+        width: 100%;
+        padding: 0;
+    }
+
+    .navbar #menu.drawer .navbar-nav {
+        margin-inline-start: auto !important;
+        flex: 0 0 auto;
+        justify-content: flex-end;
+    }
+}
+
+@media (max-width: 480px) {
+    .fs-3xl { font-size: 2rem; }
+    .p-7 { padding: 20px; }
+}
