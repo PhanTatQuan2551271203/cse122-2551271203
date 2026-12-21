@@ -1,0 +1,194 @@
+/* Bổ sung kiểu trình bày để giữ bố cục khi CDN chưa tải. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f6f8;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    color: #212529;
+    line-height: 1.5;
+}
+
+main.container {
+    width: calc(100% - 2rem);
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+main .card {
+    border: 1px solid #d9dce0;
+    border-radius: .75rem;
+    background: #fff;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075);
+}
+
+main .card-body {
+    padding: 1.5rem;
+}
+
+.table-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-bottom: 1rem;
+}
+
+.table-heading h4 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+main .badge {
+    display: inline-block;
+    font-size: .75rem;
+    font-weight: 700;
+    padding: .35em .75em;
+    border-radius: 50rem;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+main .badge-lg {
+    font-size: .875rem;
+    padding: .55em 1em;
+}
+
+main .badge.theme-primary {
+    background: #0788ef;
+    color: white;
+}
+
+main .badge.theme-success {
+    background: #00ad59;
+    color: white;
+}
+
+main .badge.theme-warning {
+    background: #ffc107;
+    color: #212529;
+}
+
+/* Bảng sẽ cuộn ngang khi chiều rộng màn hình không đủ. */
+main .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+main .table {
+    width: 100%;
+    min-width: 620px;
+    margin: 0;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+main .table th,
+main .table td {
+    padding: .55rem .65rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #dee2e6;
+    white-space: nowrap;
+}
+
+main .table thead[data-bs-theme="dark"] th {
+    background: #111416;
+    color: white;
+    border-color: #343a40;
+    font-weight: 700;
+}
+
+main .table tbody th {
+    font-weight: 400;
+}
+
+main .table-striped tbody tr:nth-child(odd) > * {
+    background-color: #f0f0f0;
+}
+
+main .table-striped tbody tr:nth-child(even) > * {
+    background-color: #fff;
+}
+
+main .table-hover tbody tr:hover > * {
+    background-color: #e3e9ef;
+}
+
+/* Thanh phân trang. */
+#phanTrang {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 1.5rem 0 0;
+    padding: 0;
+}
+
+#phanTrang .page-link {
+    position: relative;
+    display: block;
+    padding: .45rem .75rem;
+    margin-left: -1px;
+    text-decoration: none;
+    border: 1px solid #dee2e6;
+    background: white;
+    color: #0875cf;
+    border-radius: 0;
+}
+
+#phanTrang li:first-child .page-link {
+    margin-left: 0;
+    border-radius: .375rem 0 0 .375rem;
+}
+
+#phanTrang li:last-child .page-link {
+    border-radius: 0 .375rem .375rem 0;
+}
+
+#phanTrang .page-item:not(.active):not(.disabled) .page-link:hover {
+    background: #e9ecef;
+}
+
+#phanTrang .page-item.active .page-link {
+    z-index: 1;
+    background: #0788ef;
+    border-color: #0788ef;
+    color: white;
+}
+
+#phanTrang .page-item.disabled .page-link {
+    background: #f1f3f5;
+    color: #6c757d;
+    cursor: default;
+    pointer-events: none;
+}
+
+.page-link:focus-visible,
+.table-responsive:focus-visible {
+    outline: 2px solid #0d6efd;
+    outline-offset: 2px;
+}
+
+@media (max-width: 576px) {
+    main.container {
+        width: calc(100% - 1.5rem);
+        padding: 1rem 0;
+    }
+
+    main .card-body {
+        padding: 1rem;
+    }
+
+    .table-heading h4 {
+        font-size: 1.2rem;
+    }
+
+    #phanTrang .page-link {
+        padding: .4rem .6rem;
+    }
+}
