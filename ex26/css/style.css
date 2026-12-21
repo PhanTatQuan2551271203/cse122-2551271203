@@ -1,0 +1,191 @@
+/* Giữ bố cục và màu sắc theo mẫu, kể cả khi CDN chưa tải được. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #212529;
+    background-color: #f5f6f8;
+    padding: 1.5rem 0;
+}
+
+.container {
+    width: 100%;
+    padding: 0 1rem;
+    margin: 0 auto;
+}
+
+.club-card {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #d9dee2;
+    border-radius: .65rem;
+    overflow: hidden;
+    box-shadow: 0 .125rem .35rem rgba(0, 0, 0, .08);
+}
+
+.club-card .card-header {
+    margin: 0;
+    padding: .7rem 1rem;
+    background-color: #00ad59;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.club-card .card-body {
+    padding: 1.5rem;
+}
+
+/* Lưới responsive: 1 cột trên mobile, 2 cột từ 768px. */
+#frmClb {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin: 0;
+}
+
+#frmClb > * {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+#frmClb > .col-12 {
+    grid-column: 1 / -1;
+}
+
+#frmClb .form-field {
+    display: grid;
+    gap: .5rem;
+    align-items: center;
+}
+
+#frmClb .form-label {
+    font-weight: 600;
+    margin: 0;
+}
+
+#frmClb .form-group {
+    border: 0;
+}
+
+#frmClb .form-group legend {
+    display: block;
+    float: none;
+    width: auto;
+    font-size: 1rem;
+    margin-bottom: .5rem;
+    padding: 0;
+}
+
+#frmClb .form-control {
+    display: block;
+    width: 100%;
+    padding: .5rem .75rem;
+    border: 1px solid #ced4da;
+    border-radius: .375rem;
+    background-color: #fff;
+    color: #212529;
+    font: inherit;
+}
+
+#frmClb .form-control:focus {
+    outline: none;
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 .2rem rgba(13, 110, 253, .20);
+}
+
+#frmClb .form-control:user-invalid {
+    border-color: #dc3545;
+}
+
+#frmClb textarea {
+    resize: vertical;
+}
+
+#frmClb .d-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+#frmClb .d-flex .form-field,
+#frmClb .form-field:has(> .check) {
+    grid-template-columns: auto minmax(0, 1fr);
+    justify-content: start;
+}
+
+#frmClb .radio,
+#frmClb .check {
+    width: 1rem;
+    height: 1rem;
+    margin: 0;
+    accent-color: #0d6efd;
+    cursor: pointer;
+}
+
+#frmClb .text-end {
+    text-align: right;
+}
+
+#frmClb .btn-solid {
+    font: inherit;
+    padding: .5rem .85rem;
+    border: 0;
+    border-radius: .375rem;
+    cursor: pointer;
+}
+
+#frmClb .theme-secondary {
+    background: #e9ecef;
+    color: #212529;
+    margin-right: .5rem;
+}
+
+#frmClb .theme-success {
+    background: #00ad59;
+    color: white;
+}
+
+#frmClb .btn-solid:hover {
+    filter: brightness(.93);
+}
+
+#frmClb .btn-solid:focus-visible {
+    outline: 2px solid #0d6efd;
+    outline-offset: 2px;
+}
+
+#ketQua {
+    margin-top: 1rem;
+    margin-bottom: 0;
+    padding: .75rem 1rem;
+    border: 1px solid #a3cfbb;
+    border-radius: .375rem;
+    background: #d1e7dd;
+    color: #0a3622;
+    overflow-wrap: anywhere;
+}
+
+#ketQua.d-none {
+    display: none !important;
+}
+
+@media (min-width: 768px) {
+    #frmClb {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 400px) {
+    .club-card .card-body {
+        padding: 1rem;
+    }
+}
