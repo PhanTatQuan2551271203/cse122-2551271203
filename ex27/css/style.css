@@ -1,0 +1,236 @@
+/* Giao diện theo đề và các quy tắc bổ sung khi CDN không tải. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f5f6f8;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #212529;
+}
+
+main.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+main > h2 {
+    text-align: center;
+    color: #dc3545;
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.25;
+    margin: 0 0 1.5rem;
+}
+
+/* Responsive: 1 cột, 2 cột từ sm, 3 cột từ lg. */
+#destinations {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    margin: 0;
+}
+
+#destinations > div {
+    min-width: 0;
+    width: auto;
+    padding: 0;
+    margin: 0;
+}
+
+#destinations .card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid #d9dce0;
+    border-radius: .65rem;
+    background: #fff;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075);
+}
+
+#destinations .card-img-top {
+    display: block;
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+}
+
+#destinations .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.25rem;
+}
+
+#destinations .card-title {
+    margin: 0 0 .5rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+#destinations .card-text {
+    color: #626971;
+    margin: 0 0 1rem;
+}
+
+.btn-solid {
+    font: inherit;
+    padding: .5rem 1rem;
+    border: 1px solid transparent;
+    border-radius: .375rem;
+    cursor: pointer;
+}
+
+#destinations .btn-solid {
+    width: 100%;
+    margin-top: auto;
+    background: #ed2345;
+    color: #fff;
+}
+
+#destinations .btn-solid:hover {
+    background: #c91d39;
+}
+
+.btn-solid:focus-visible,
+.accordion-header:focus-visible,
+.btn-close:focus-visible {
+    outline: 2px solid #0d6efd;
+    outline-offset: -2px;
+}
+
+/* Accordion: mở một mục duy nhất nhờ thuộc tính name của details. */
+#ac {
+    margin-top: 1.5rem;
+    overflow: hidden;
+    border: 1px solid #d9dce0;
+    border-radius: .65rem;
+    background: #fff;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075);
+}
+
+#ac .accordion-item + .accordion-item {
+    border-top: 1px solid #d9dce0;
+}
+
+#ac .accordion-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    list-style: none;
+    cursor: pointer;
+    color: #212529;
+    background: #fff;
+}
+
+#ac summary::-webkit-details-marker {
+    display: none;
+}
+
+#ac details[open] > .accordion-header {
+    color: #084298;
+    background: #cfe8fc;
+    border-bottom: 1px solid #b6d4fe;
+}
+
+#ac .accordion-icon {
+    flex-shrink: 0;
+    transition: transform .2s;
+}
+
+#ac details[open] .accordion-icon {
+    transform: rotate(180deg);
+}
+
+#ac .accordion-body {
+    padding: 1rem 1.25rem;
+}
+
+/* Dialog gốc, có nền mờ và giữ tiêu điểm bàn phím. */
+#md {
+    width: min(500px, calc(100% - 2rem));
+    max-height: calc(100% - 2rem);
+    margin: auto;
+    padding: 0;
+    border: 1px solid #dee2e6;
+    border-radius: .65rem;
+    background: white;
+    color: #212529;
+    box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .2);
+}
+
+#md:not([open]) {
+    display: none;
+}
+
+#md::backdrop {
+    background-color: rgba(0, 0, 0, .5);
+}
+
+#md .dialog-header,
+#md .dialog-body,
+#md .dialog-footer {
+    padding: 1rem;
+}
+
+#md .dialog-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+#md .dialog-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+#md .btn-close {
+    position: relative;
+    background: transparent;
+    border: 0;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+#md .btn-close::before {
+    content: "×";
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+#md .dialog-footer {
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid #dee2e6;
+}
+
+#md .theme-secondary {
+    background: #e9ecef;
+    color: #212529;
+}
+
+@media (min-width: 576px) {
+    #destinations {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    #destinations {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
