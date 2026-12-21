@@ -76,13 +76,7 @@ body {
     border: 0;
 }
 
-#frmClb .form-group legend {
-    display: block;
-    float: none;
-    width: auto;
-    font-size: 1rem;
-    margin-bottom: .5rem;
-    padding: 0;
+
 }
 
 #frmClb .form-control {
