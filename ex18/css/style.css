@@ -96,34 +96,7 @@ h1 {
     margin-bottom: 4px;
 }
 
-@media (max-width: 650px) {
-    body {
-        font-size: 17px;
-    }
 
-    h1 {
-        font-size: 30px;
-    }
-
-    .tieu-de-phu {
-        font-size: 20px;
-    }
-
-    .anh-hoa {
-        float: none;
-        width: 100%;
-        margin: 0 0 20px;
-    }
-
-    .anh-hoa img {
-        margin: 0 auto;
-    }
-
-    .huong-vi {
-        padding: 16px;
-    }
-
-    .huong-vi ul {
         columns: 1;
     }
 }
