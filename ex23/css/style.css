@@ -1,12 +1,41 @@
 @charset "UTF-8";
 
+/* Bảng màu: các giá trị mặc định giữ nguyên theo đề bài. */
+:root {
+    color-scheme: light;
+    --bai-chu: #0f172a;
+    --bai-nen: #f5f7fa;
+    --bai-chu-phu: #64748b;
+    --bai-nhan: #2563eb;
+    --bai-trang: #fff;
+}
+
+/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --bai-nen: #0f172a;
+        --bai-chu: #e2e8f0;
+        --bai-chu-phu: #b4c2d5;
+        --bai-nhan: #60a5fa;
+    }
+}
+
 * {
     box-sizing: border-box;
 }
 
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--bai-chu);
+    background-color: var(--bai-nen);
+}
 
-
-
+.thu-vien {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 16px;
 }
 
 .tieu-de {
@@ -21,7 +50,7 @@
 }
 
 .tieu-de p {
-    color: #64748b;
+    color: var(--bai-chu-phu);
     font-size: 15px;
     line-height: 1.5;
     margin: 0;
@@ -57,7 +86,7 @@
     right: 0;
     bottom: 0;
     padding: 25px 14px 10px;
-    color: #fff;
+    color: var(--bai-trang);
     font-size: 15px;
     line-height: 1.4;
     background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.78));
@@ -76,7 +105,7 @@
 }
 
 .o-anh:focus-visible {
-    outline: 3px solid #2563eb;
+    outline: 3px solid var(--bai-nhan);
     outline-offset: 3px;
 }
 
