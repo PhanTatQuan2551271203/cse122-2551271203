@@ -3,38 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chế độ Tối / Sáng</title>
+    <title>Thư viện ảnh — Hiệu ứng Hover</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="trang">
-        <header class="thanh-dau">
-            <h1>Chế độ Tối / Sáng</h1>
-            <button id="cong-gat" class="cong-gat" type="button"
-                    role="switch" aria-label="Chế độ tối" aria-checked="false">
-                <span class="cham-tron" aria-hidden="true"></span>
-            </button>
+    <main class="thu-vien">
+        <header class="tieu-de">
+            <h1>Thư viện ảnh — Hiệu ứng Hover</h1>
+            <p>Rê chuột lên ảnh để thấy hiệu ứng phóng to (zoom) và lớp phủ chú thích.</p>
         </header>
 
-        <section class="danh-sach-the" aria-label="Thông tin kỹ thuật">
-            <article class="the">
-                <h2>Biến CSS (CSS Variables)</h2>
-                <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
-            </article>
+        <div class="luoi-anh">
+            <figure class="o-anh" tabindex="0">
+                <img src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long" width="1280" height="855">
+                <figcaption class="lop-phu">Vịnh Hạ Long</figcaption>
+            </figure>
 
-            <article class="the">
-                <h2>Chuyển đổi bằng JavaScript</h2>
-                <p>Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
-            </article>
+            <figure class="o-anh" tabindex="0">
+                <img src="images/2-son-doong.jpg" alt="Hang Sơn Đoòng" width="768" height="1024">
+                <figcaption class="lop-phu">Hang Sơn Đoòng</figcaption>
+            </figure>
 
-            <article class="the">
-                <h2>Chuyển màu mượt</h2>
-                <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
-            </article>
-        </section>
+            <figure class="o-anh" tabindex="0">
+                <img src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc" width="1280" height="960">
+                <figcaption class="lop-phu">Thác Bản Giốc</figcaption>
+            </figure>
 
-        <p class="trang-thai" id="trang-thai" aria-live="polite">Đây là giao diện ở chế độ SÁNG (đang bật).</p>
+            <figure class="o-anh" tabindex="0">
+                <img src="images/4-fansipan.jpg" alt="Fansipan" width="1280" height="854">
+                <figcaption class="lop-phu">Fansipan</figcaption>
+            </figure>
+
+            <figure class="o-anh" tabindex="0">
+                <img src="images/5-mekong.jpg" alt="Đồng bằng sông Cửu Long" width="1280" height="853">
+                <figcaption class="lop-phu">Đồng bằng sông Cửu Long</figcaption>
+            </figure>
+
+            <figure class="o-anh" tabindex="0">
+                <img src="images/6-phong-nha.jpg" alt="Động Phong Nha" width="1280" height="763">
+                <figcaption class="lop-phu">Động Phong Nha</figcaption>
+            </figure>
+        </div>
     </main>
-    <script src="js/script.js"></script>
 </body>
 </html>
