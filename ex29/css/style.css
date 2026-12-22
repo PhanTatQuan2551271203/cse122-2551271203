@@ -6,12 +6,7 @@
 
 }
 
-main.container {
-    width: calc(100% - 2rem);
-    max-width: 1140px;
-    margin: 0 auto;
-    padding: 2rem 0;
-}
+m
 
 main .card {
     border: 1px solid #d9dce0;
