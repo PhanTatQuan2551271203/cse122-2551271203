@@ -1,9 +1,53 @@
+/* Bảng màu: các giá trị mặc định giữ nguyên theo đề bài. */
+:root {
+    color-scheme: light;
+    --bai-chu-muc-mo: #084298;
+    --bai-nhan: #0d6efd;
+    --bai-chu: #212529;
+    --bai-chu-phu: #626971;
+    --bai-vien-muc-mo: #b6d4fe;
+    --bai-do-hover: #c91d39;
+    --bai-nen-muc-mo: #cfe8fc;
+    --bai-vien: #d9dce0;
+    --bai-tieu-de: #dc3545;
+    --bai-vien-dialog: #dee2e6;
+    --bai-nen-nut: #e9ecef;
+    --bai-do-nut: #ed2345;
+    --bai-nen: #f5f6f8;
+    --bai-trang: #fff;
+    --bai-be-mat: #fff;
+}
+
+/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --bai-nen: #151b23;
+        --bai-chu: #e5e7eb;
+        --bai-be-mat: #202935;
+        --bai-chu-phu: #aeb9c8;
+        --bai-vien: #475569;
+        --bai-vien-dialog: #475569;
+        --bai-chu-muc-mo: #dbeafe;
+        --bai-nen-muc-mo: #293d60;
+        --bai-vien-muc-mo: #3b5e91;
+        --bai-nen-nut: #394657;
+        --bai-tieu-de: #ff8492;
+    }
+}
+
 /* Giao diện theo đề và các quy tắc bổ sung khi CDN không tải. */
 * {
     box-sizing: border-box;
 }
 
-
+body {
+    margin: 0;
+    background-color: var(--bai-nen);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--bai-chu);
 }
 
 main.container {
@@ -15,7 +59,7 @@ main.container {
 
 main > h2 {
     text-align: center;
-    color: #dc3545;
+    color: var(--bai-tieu-de);
     font-size: 2rem;
     font-weight: 500;
     line-height: 1.25;
@@ -37,7 +81,15 @@ main > h2 {
     margin: 0;
 }
 
-
+#destinations .card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid var(--bai-vien);
+    border-radius: .65rem;
+    background: var(--bai-be-mat);
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075);
 }
 
 #destinations .card-img-top {
@@ -61,7 +113,7 @@ main > h2 {
 }
 
 #destinations .card-text {
-    color: #626971;
+    color: var(--bai-chu-phu);
     margin: 0 0 1rem;
 }
 
@@ -76,18 +128,18 @@ main > h2 {
 #destinations .btn-solid {
     width: 100%;
     margin-top: auto;
-    background: #ed2345;
-    color: #fff;
+    background: var(--bai-do-nut);
+    color: var(--bai-trang);
 }
 
 #destinations .btn-solid:hover {
-    background: #c91d39;
+    background: var(--bai-do-hover);
 }
 
 .btn-solid:focus-visible,
 .accordion-header:focus-visible,
 .btn-close:focus-visible {
-    outline: 2px solid #0d6efd;
+    outline: 2px solid var(--bai-nhan);
     outline-offset: -2px;
 }
 
@@ -95,14 +147,14 @@ main > h2 {
 #ac {
     margin-top: 1.5rem;
     overflow: hidden;
-    border: 1px solid #d9dce0;
+    border: 1px solid var(--bai-vien);
     border-radius: .65rem;
-    background: #fff;
+    background: var(--bai-be-mat);
     box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075);
 }
 
 #ac .accordion-item + .accordion-item {
-    border-top: 1px solid #d9dce0;
+    border-top: 1px solid var(--bai-vien);
 }
 
 #ac .accordion-header {
@@ -113,8 +165,8 @@ main > h2 {
     padding: 1rem 1.25rem;
     list-style: none;
     cursor: pointer;
-    color: #212529;
-    background: #fff;
+    color: var(--bai-chu);
+    background: var(--bai-be-mat);
 }
 
 #ac summary::-webkit-details-marker {
@@ -122,9 +174,9 @@ main > h2 {
 }
 
 #ac details[open] > .accordion-header {
-    color: #084298;
-    background: #cfe8fc;
-    border-bottom: 1px solid #b6d4fe;
+    color: var(--bai-chu-muc-mo);
+    background: var(--bai-nen-muc-mo);
+    border-bottom: 1px solid var(--bai-vien-muc-mo);
 }
 
 #ac .accordion-icon {
@@ -146,10 +198,10 @@ main > h2 {
     max-height: calc(100% - 2rem);
     margin: auto;
     padding: 0;
-    border: 1px solid #dee2e6;
+    border: 1px solid var(--bai-vien-dialog);
     border-radius: .65rem;
-    background: white;
-    color: #212529;
+    background: var(--bai-be-mat);
+    color: var(--bai-chu);
     box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .2);
 }
 
@@ -172,7 +224,7 @@ main > h2 {
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    border-bottom: 1px solid #dee2e6;
+    border-bottom: 1px solid var(--bai-vien-dialog);
 }
 
 #md .dialog-title {
@@ -201,12 +253,12 @@ main > h2 {
 #md .dialog-footer {
     display: flex;
     justify-content: flex-end;
-    border-top: 1px solid #dee2e6;
+    border-top: 1px solid var(--bai-vien-dialog);
 }
 
 #md .theme-secondary {
-    background: #e9ecef;
-    color: #212529;
+    background: var(--bai-nen-nut);
+    color: var(--bai-chu);
 }
 
 @media (min-width: 576px) {
