@@ -11,10 +11,7 @@ frmClb.addEventListener("submit", function (e) {
         return;
     }
 
-    const hoTen = document.getElementById("hoTen").value.trim();
-    const maSv = document.getElementById("maSv").value.trim();
-    const lop = document.getElementById("lop").value;
-    const kyNang = frmClb.querySelector('input[name="kn"]:checked').value;
+    c
 
     ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
     ketQua.classList.remove("d-none");
