@@ -14,21 +14,21 @@
             data-bs-autoplay="true" aria-label="Trình chiếu điểm đến">
             <div class="carousel-inner" tabindex="0">
                 <div class="carousel-item position-relative active">
-                    <img src="images/1-vinh-ha-long.jpg" class="d-block w-100" alt="Vịnh Hạ Long">
+                    <img src="images/1-vinh-ha-long.jpg" class="d-block w-100" alt="Vịnh Hạ Long" width="1280" height="855">
                     <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3 slide-caption">
                         <h5>Vịnh Hạ Long</h5>
                         <p class="mb-0">Kỳ quan thiên nhiên thế giới</p>
                     </div>
                 </div>
                 <div class="carousel-item position-relative">
-                    <img src="images/2-son-doong.jpg" class="d-block w-100" alt="Hang Sơn Đoòng">
+                    <img src="images/2-son-doong.jpg" class="d-block w-100" alt="Hang Sơn Đoòng" width="768" height="1024">
                     <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3 slide-caption">
                         <h5>Hang Sơn Đoòng</h5>
                         <p class="mb-0">Khám phá lòng đất kỳ vĩ</p>
                     </div>
                 </div>
                 <div class="carousel-item position-relative">
-                    <img src="images/3-thac-ban-gioc.jpg" class="d-block w-100" alt="Thác Bản Giốc">
+                    <img src="images/3-thac-ban-gioc.jpg" class="d-block w-100" alt="Thác Bản Giốc" width="1280" height="960">
                     <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3 slide-caption">
                         <h5>Thác Bản Giốc</h5>
                         <p class="mb-0">Vẻ đẹp biên cương Việt Nam</p>
@@ -78,16 +78,20 @@
         </div>
     </main>
 
-    <script type="module" id="bootstrap-js" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script>
-        // Dự phòng khi không tải được Bootstrap CDN. Không tạo thư mục js riêng.
+    <script type="module">
+        // Fallback nếu Bootstrap CDN không tải được; không chạy song song với Bootstrap.
         document.getElementById("bootstrap-js").addEventListener("error", function () {
             const carousel = document.getElementById("trinh");
             const track = carousel.querySelector(".carousel-inner");
             const slides = Array.from(track.querySelectorAll(".carousel-item"));
             const dots = Array.from(carousel.querySelectorAll("[data-bs-slide-to]"));
+            const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
             let current = 0;
+            let target = 0;
             let timer;
+            let scrollTimer;
+            let hovered = false;
+            let focused = false;
 
             function update(index) {
                 current = index;
@@ -100,28 +104,47 @@
             }
 
             function go(index) {
-                index = (index + slides.length) % slides.length;
-                track.scrollTo({ left: index * track.clientWidth, behavior: "smooth" });
-                update(index);
+                target = (index + slides.length) % slides.length;
+                track.scrollTo({
+                    left: target * track.clientWidth,
+                    behavior: reducedMotion.matches ? "instant" : "smooth"
+                });
+                update(target);
             }
 
             function start() {
                 clearInterval(timer);
-                if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-                    timer = setInterval(() => go(current + 1), 5000);
+                if (!reducedMotion.matches && !hovered && !focused && !document.hidden) {
+                    timer = setInterval(() => go(target + 1), 5000);
                 }
             }
 
-            carousel.querySelector('[data-bs-slide="prev"]').addEventListener("click", () => { go(current - 1); start(); });
-            carousel.querySelector('[data-bs-slide="next"]').addEventListener("click", () => { go(current + 1); start(); });
+            carousel.querySelector('[data-bs-slide="prev"]').addEventListener("click", () => { go(target - 1); start(); });
+            carousel.querySelector('[data-bs-slide="next"]').addEventListener("click", () => { go(target + 1); start(); });
             dots.forEach((dot, i) => dot.addEventListener("click", () => { go(i); start(); }));
+
+            // Khi cuộn bằng tay hoặc kết thúc chuyển động, đồng bộ slide và chỉ mục.
             track.addEventListener("scroll", () => {
-                if (track.clientWidth) {
-                    update(Math.max(0, Math.min(slides.length - 1, Math.round(track.scrollLeft / track.clientWidth))));
-                }
+                clearTimeout(scrollTimer);
+                scrollTimer = setTimeout(() => {
+                    if (!track.clientWidth) return;
+                    target = Math.max(0, Math.min(slides.length - 1, Math.round(track.scrollLeft / track.clientWidth)));
+                    update(target);
+                }, 120);
             }, { passive: true });
-            carousel.addEventListener("mouseenter", () => clearInterval(timer));
-            carousel.addEventListener("mouseleave", start);
+
+            carousel.addEventListener("mouseenter", () => { hovered = true; start(); });
+            carousel.addEventListener("mouseleave", () => { hovered = false; start(); });
+            carousel.addEventListener("focusin", () => { focused = true; start(); });
+            carousel.addEventListener("focusout", event => {
+                if (!carousel.contains(event.relatedTarget)) { focused = false; start(); }
+            });
+            reducedMotion.addEventListener("change", start);
+            document.addEventListener("visibilitychange", start);
+            window.addEventListener("resize", () => {
+                track.scrollTo({ left: current * track.clientWidth, behavior: "instant" });
+            });
+            update(0);
             start();
 
             const tabs = Array.from(document.querySelectorAll('[data-bs-toggle="tab"]'));
@@ -150,7 +173,8 @@
                     tabs[next].focus();
                 });
             });
-        });
+        }, { once: true });
     </script>
+    <script type="module" id="bootstrap-js" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
