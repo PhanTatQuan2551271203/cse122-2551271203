@@ -1,7 +1,7 @@
 const anhHoa = document.getElementById("hoa-hong");
 const cacNut = document.querySelectorAll(".thanh-nut button");
 
-// Đổi lớp CSS ảnh và đánh dấu nút đang được chọn.
+.
 function chonHieuUng(nut) {
     const hieuUng = nut.dataset.effect;
     anhHoa.className = "anh-hoa " + hieuUng;
