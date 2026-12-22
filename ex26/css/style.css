@@ -1,9 +1,52 @@
+/* Bảng màu: các giá trị mặc định giữ nguyên theo đề bài. */
+:root {
+    color-scheme: light;
+    --bai-xanh-la: #00ad59;
+    --bai-chu-thanh-cong: #0a3622;
+    --bai-nhan: #0d6efd;
+    --bai-chu: #212529;
+    --bai-focus: #86b7fe;
+    --bai-vien-thanh-cong: #a3cfbb;
+    --bai-vien-input: #ced4da;
+    --bai-nen-thanh-cong: #d1e7dd;
+    --bai-vien: #d9dee2;
+    --bai-loi: #dc3545;
+    --bai-nen-nut: #e9ecef;
+    --bai-nen: #f5f6f8;
+    --bai-trang: #fff;
+    --bai-be-mat: #fff;
+}
+
+/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --bai-nen: #151b23;
+        --bai-chu: #e5e7eb;
+        --bai-be-mat: #202935;
+        --bai-vien: #475569;
+        --bai-vien-input: #64748b;
+        --bai-nen-nut: #394657;
+        --bai-nen-thanh-cong: #173a2b;
+        --bai-vien-thanh-cong: #357a55;
+        --bai-chu-thanh-cong: #b7efcf;
+        --bai-loi: #ff8f99;
+    }
+}
+
 /* Giữ bố cục và màu sắc theo mẫu, kể cả khi CDN chưa tải được. */
 * {
     box-sizing: border-box;
 }
 
-
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--bai-chu);
+    background-color: var(--bai-nen);
+    padding: 1.5rem 0;
 }
 
 .container {
@@ -15,8 +58,8 @@
 .club-card {
     max-width: 720px;
     margin: 0 auto;
-    background: #fff;
-    border: 1px solid #d9dee2;
+    background: var(--bai-be-mat);
+    border: 1px solid var(--bai-vien);
     border-radius: .65rem;
     overflow: hidden;
     box-shadow: 0 .125rem .35rem rgba(0, 0, 0, .08);
@@ -25,7 +68,7 @@
 .club-card .card-header {
     margin: 0;
     padding: .7rem 1rem;
-    background-color: #00ad59;
+    background-color: var(--bai-xanh-la);
     color: white;
     font-size: 1.2rem;
     font-weight: 700;
@@ -69,28 +112,34 @@
     border: 0;
 }
 
-
+#frmClb .form-group legend {
+    display: block;
+    float: none;
+    width: auto;
+    font-size: 1rem;
+    margin-bottom: .5rem;
+    padding: 0;
 }
 
 #frmClb .form-control {
     display: block;
     width: 100%;
     padding: .5rem .75rem;
-    border: 1px solid #ced4da;
+    border: 1px solid var(--bai-vien-input);
     border-radius: .375rem;
-    background-color: #fff;
-    color: #212529;
+    background-color: var(--bai-be-mat);
+    color: var(--bai-chu);
     font: inherit;
 }
 
 #frmClb .form-control:focus {
     outline: none;
-    border-color: #86b7fe;
+    border-color: var(--bai-focus);
     box-shadow: 0 0 0 .2rem rgba(13, 110, 253, .20);
 }
 
 #frmClb .form-control:user-invalid {
-    border-color: #dc3545;
+    border-color: var(--bai-loi);
 }
 
 #frmClb textarea {
@@ -114,7 +163,7 @@
     width: 1rem;
     height: 1rem;
     margin: 0;
-    accent-color: #0d6efd;
+    accent-color: var(--bai-nhan);
     cursor: pointer;
 }
 
@@ -131,13 +180,13 @@
 }
 
 #frmClb .theme-secondary {
-    background: #e9ecef;
-    color: #212529;
+    background: var(--bai-nen-nut);
+    color: var(--bai-chu);
     margin-right: .5rem;
 }
 
 #frmClb .theme-success {
-    background: #00ad59;
+    background: var(--bai-xanh-la);
     color: white;
 }
 
@@ -146,7 +195,7 @@
 }
 
 #frmClb .btn-solid:focus-visible {
-    outline: 2px solid #0d6efd;
+    outline: 2px solid var(--bai-nhan);
     outline-offset: 2px;
 }
 
@@ -154,10 +203,10 @@
     margin-top: 1rem;
     margin-bottom: 0;
     padding: .75rem 1rem;
-    border: 1px solid #a3cfbb;
+    border: 1px solid var(--bai-vien-thanh-cong);
     border-radius: .375rem;
-    background: #d1e7dd;
-    color: #0a3622;
+    background: var(--bai-nen-thanh-cong);
+    color: var(--bai-chu-thanh-cong);
     overflow-wrap: anywhere;
 }
 
