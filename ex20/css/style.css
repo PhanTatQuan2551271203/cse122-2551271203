@@ -1,10 +1,31 @@
 @charset "UTF-8";
 
+/* Bảng màu: các giá trị mặc định giữ nguyên theo đề bài. */
+:root {
+    color-scheme: dark;
+    --bai-nen: #111719;
+    --bai-khung-anh: #1c2226;
+    --bai-chu: #f0f0f0;
+    --bai-nen-nut: #232b30;
+    --bai-nut-hover: #364046;
+    --bai-vien-nut: #404c52;
+    --bai-nhan: #0d6efd;
+    --bai-chu-nut: #e9ecef;
+    --bai-focus: #8abaff;
+    --bai-trang: #fff;
+    --bai-vang-anh-kim: #d4af37;
+}
+
 * {
     box-sizing: border-box;
 }
 
-
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bai-nen);
+    color: var(--bai-chu);
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .bo-loc-svg {
@@ -12,7 +33,11 @@
     pointer-events: none;
 }
 
-
+.phong-thi-nghiem {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 26px 16px;
+    text-align: center;
 }
 
 .khung-anh {
@@ -20,7 +45,7 @@
     max-width: 460px;
     margin: 0 auto;
     padding: 22px;
-    background: #1c2226;
+    background: var(--bai-khung-anh);
     border-radius: 12px;
 }
 
@@ -42,7 +67,7 @@
     font-weight: normal;
     font-style: italic;
     line-height: 1.3;
-    color: #d4af37;
+    color: var(--bai-vang-anh-kim);
     background: linear-gradient(100deg, #b88b15, #ffe99b, #c99512);
     background-clip: text;
     -webkit-background-clip: text;
@@ -59,11 +84,11 @@
 }
 
 .thanh-nut button {
-    border: 1px solid #404c52;
+    border: 1px solid var(--bai-vien-nut);
     border-radius: 7px;
     padding: 9px 16px;
-    background-color: #232b30;
-    color: #e9ecef;
+    background-color: var(--bai-nen-nut);
+    color: var(--bai-chu-nut);
     font: inherit;
     font-size: 16px;
     cursor: pointer;
@@ -71,17 +96,17 @@
 }
 
 .thanh-nut button:hover {
-    background-color: #364046;
+    background-color: var(--bai-nut-hover);
 }
 
 .thanh-nut button.active {
-    background-color: #0d6efd;
-    color: #fff;
-    border-color: #0d6efd;
+    background-color: var(--bai-nhan);
+    color: var(--bai-trang);
+    border-color: var(--bai-nhan);
 }
 
 .thanh-nut button:focus-visible {
-    outline: 2px solid #8abaff;
+    outline: 2px solid var(--bai-focus);
     outline-offset: 3px;
 }
 
