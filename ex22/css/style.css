@@ -1,14 +1,6 @@
 @charset "UTF-8";
 
-/* Bảng màu mặc định của giao diện sáng. */
-:root {
-    --nen: #ffffff;
-    --chu: #0f172a;
-    --the: #f1f5f9;
-    --vien: #e2e8f0;
-    --nhan: #2563eb;
-    --chu-phu: #64748b;
-    --trang: #ffffff;
+
 }
 
 /* Chỉ ghi đè các biến màu khi chuyển sang giao diện tối. */
