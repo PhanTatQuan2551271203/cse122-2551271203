@@ -1,12 +1,63 @@
+/* Bảng màu: các giá trị mặc định giữ nguyên theo đề bài. */
+:root {
+    color-scheme: light;
+    --bai-chu-xanh-la: #009c50;
+    --bai-xanh-la: #00ad59;
+    --bai-nhan: #0788ef;
+    --bai-xanh-duong: #0875cf;
+    --bai-nhan-hover: #0875cf;
+    --bai-focus: #0d6efd;
+    --bai-xanh-nhat: #0dcaf0;
+    --bai-chu-info: #12343c;
+    --bai-sidebar: #171c1f;
+    --bai-chu: #212529;
+    --bai-chu-phu: #656b71;
+    --bai-chu-vang: #a77c00;
+    --bai-chu-do: #dc2343;
+    --bai-vien: #dee2e6;
+    --bai-nen-tien-do: #e9ecef;
+    --bai-do: #ed2345;
+    --bai-nen: #f5f6f8;
+    --bai-vang: #ffc107;
+    --bai-trang: #fff;
+    --bai-be-mat: #fff;
+}
+
+/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --bai-nen: #151b23;
+        --bai-chu: #e5e7eb;
+        --bai-be-mat: #202935;
+        --bai-chu-phu: #aeb9c8;
+        --bai-vien: #475569;
+        --bai-nen-tien-do: #394657;
+        --bai-chu-xanh-la: #5ee09c;
+        --bai-xanh-duong: #93c5fd;
+        --bai-chu-vang: #facc15;
+        --bai-chu-do: #ff8492;
+    }
+}
+
 /* Giao diện Dashboard và các kiểu dự phòng khi CDN không tải. */
 * {
     box-sizing: border-box;
 }
 
-
+body {
+    margin: 0;
+    background: var(--bai-nen);
+    color: var(--bai-chu);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    font-size: 1rem;
 }
 
-
+body > .container-fluid {
+    width: 100%;
+    padding: 0;
+}
 
 .dashboard {
     display: flex;
@@ -21,11 +72,16 @@
     width: 230px;
     flex: 0 0 230px;
     padding: 1rem;
-    background: #171c1f;
-    color: #fff;
+    background: var(--bai-sidebar);
+    color: var(--bai-trang);
 }
 
-
+.sidebar h5 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0;
+    padding: 0 0 .5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, .3);
 }
 
 .sidebar .nav {
@@ -49,8 +105,8 @@
 }
 
 .sidebar .nav-link.active {
-    background: #0788ef;
-    color: #fff;
+    background: var(--bai-nhan);
+    color: var(--bai-trang);
 }
 
 .sidebar .nav-link:not(.active):hover {
@@ -87,8 +143,8 @@
     padding: .45rem .75rem;
     border: 0;
     border-radius: .375rem;
-    background: #0788ef;
-    color: #fff;
+    background: var(--bai-nhan);
+    color: var(--bai-trang);
     font-family: inherit;
     font-size: .875rem;
     cursor: pointer;
@@ -96,7 +152,7 @@
 }
 
 .dashboard-header .btn-solid:hover {
-    background: #0875cf;
+    background: var(--bai-nhan-hover);
 }
 
 /* Lưới 4 thẻ chỉ số tại breakpoint md. */
@@ -115,7 +171,7 @@
 }
 
 .dashboard-main .card {
-    background: #fff;
+    background: var(--bai-be-mat);
     border: 0;
     border-radius: .75rem;
     overflow: hidden;
@@ -132,7 +188,7 @@
 
 .stat-card .text-sm {
     font-size: .875rem;
-    color: #656b71;
+    color: var(--bai-chu-phu);
 }
 
 .stat-card h3 {
@@ -143,19 +199,19 @@
 }
 
 .stat-card .fg-primary {
-    color: #0875cf;
+    color: var(--bai-xanh-duong);
 }
 
 .stat-card .fg-success {
-    color: #009c50;
+    color: var(--bai-chu-xanh-la);
 }
 
 .stat-card .fg-warning {
-    color: #a77c00;
+    color: var(--bai-chu-vang);
 }
 
 .stat-card .fg-danger {
-    color: #dc2343;
+    color: var(--bai-chu-do);
 }
 
 /* Chiều cao thanh tiến độ đúng theo yêu cầu: 6px. */
@@ -167,7 +223,7 @@
     display: flex;
     height: var(--bs-progress-height);
     overflow: hidden;
-    background: #e9ecef;
+    background: var(--bai-nen-tien-do);
     border-radius: 50rem;
 }
 
@@ -176,28 +232,28 @@
 }
 
 .theme-primary {
-    background-color: #0788ef;
-    color: #fff;
+    background-color: var(--bai-nhan);
+    color: var(--bai-trang);
 }
 
 .theme-success {
-    background-color: #00ad59;
-    color: #fff;
+    background-color: var(--bai-xanh-la);
+    color: var(--bai-trang);
 }
 
 .theme-warning {
-    background-color: #ffc107;
+    background-color: var(--bai-vang);
     color: #212529;
 }
 
 .theme-danger {
-    background-color: #ed2345;
-    color: #fff;
+    background-color: var(--bai-do);
+    color: var(--bai-trang);
 }
 
 .theme-info {
-    background-color: #0dcaf0;
-    color: #12343c;
+    background-color: var(--bai-xanh-nhat);
+    color: var(--bai-chu-info);
 }
 
 /* Danh sách tiến độ theo chương. */
@@ -206,8 +262,8 @@
     margin: 0;
     font-size: 1rem;
     font-weight: 700;
-    background: #fff;
-    border-bottom: 1px solid #dee2e6;
+    background: var(--bai-be-mat);
+    border-bottom: 1px solid var(--bai-vien);
 }
 
 .chapter-card .list-group {
@@ -224,8 +280,8 @@
     gap: .75rem;
     padding: .6rem 1rem;
     border: 0;
-    border-bottom: 1px solid #dee2e6;
-    background: #fff;
+    border-bottom: 1px solid var(--bai-vien);
+    background: var(--bai-be-mat);
 }
 
 .chapter-card .list-group-item:last-child {
@@ -244,7 +300,7 @@
 
 button:focus-visible,
 a:focus-visible {
-    outline: 2px solid #0d6efd;
+    outline: 2px solid var(--bai-focus);
     outline-offset: 2px;
 }
 
