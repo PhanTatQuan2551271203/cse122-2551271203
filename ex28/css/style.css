@@ -1,15 +1,55 @@
+/* Bảng màu: các giá trị mặc định giữ nguyên theo đề bài. */
+:root {
+    color-scheme: light;
+    --bai-tieu-de: #0875ce;
+    --bai-focus: #0d6efd;
+    --bai-nhan: #0d87ed;
+    --bai-chu: #212529;
+    --bai-chu-nut: #495057;
+    --bai-vien: #d9dce0;
+    --bai-nen-hover: #e5eaf0;
+    --bai-nen: #f5f6f8;
+    --bai-trang: #fff;
+    --bai-be-mat: #fff;
+    --bai-chu-tab: #495057;
+}
+
+/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --bai-nen: #151b23;
+        --bai-chu: #e5e7eb;
+        --bai-be-mat: #202935;
+        --bai-vien: #475569;
+        --bai-tieu-de: #93c5fd;
+        --bai-chu-tab: #cbd5e1;
+        --bai-nen-hover: #394657;
+    }
+}
+
 * {
     box-sizing: border-box;
 }
 
-
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--bai-chu);
+    background-color: var(--bai-nen);
 }
 
-
+main.container {
+    max-width: 900px;
+    width: calc(100% - 2rem);
+    margin: 0 auto;
+    padding: 1.5rem 0 2rem;
 }
 
 main h1 {
-    color: #0875ce;
+    color: var(--bai-tieu-de);
     text-align: center;
     font-size: 2.5rem;
     font-weight: 700;
@@ -110,7 +150,7 @@ main h1 {
     padding: 0;
     border: 0;
     border-radius: .5rem;
-    color: #495057;
+    color: var(--bai-chu-nut);
     background: rgba(255, 255, 255, .85);
 }
 
@@ -193,32 +233,32 @@ main h1 {
     font: inherit;
     border: 0;
     border-radius: 2rem;
-    color: #495057;
+    color: var(--bai-chu-tab);
     background: transparent;
     cursor: pointer;
 }
 
 .tab-navigation .nav-link.active {
-    background: #0d87ed;
-    color: #fff;
+    background: var(--bai-nhan);
+    color: var(--bai-trang);
 }
 
 .tab-navigation .nav-link:hover:not(.active) {
-    background: #e5eaf0;
+    background: var(--bai-nen-hover);
 }
 
 button:focus-visible,
 .tab-pane:focus-visible,
 .carousel-inner:focus-visible {
-    outline: 2px solid #0d6efd;
+    outline: 2px solid var(--bai-focus);
     outline-offset: 2px;
 }
 
 main .tab-content {
     margin-top: 1rem;
     padding: 1.5rem;
-    background: #fff;
-    border: 1px solid #d9dce0;
+    background: var(--bai-be-mat);
+    border: 1px solid var(--bai-vien);
     border-radius: .5rem;
     box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075);
 }
