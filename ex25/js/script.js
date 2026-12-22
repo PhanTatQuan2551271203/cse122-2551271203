@@ -4,15 +4,7 @@ const nutMenu = document.querySelector(".navbar-toggler");
 const nutDong = menu.querySelector(".btn-close");
 const manHinhRong = window.matchMedia("(min-width: 1024px)");
 
-function capNhatMenu() {
-    if (manHinhRong.matches) {
-        if (menu.matches(":modal")) menu.close();
-        if (!menu.open) menu.show();
-        nutMenu.setAttribute("aria-expanded", "false");
-    } else {
-        if (menu.open) menu.close();
-        nutMenu.setAttribute("aria-expanded", "false");
-    }
+
 }
 
 nutMenu.addEventListener("click", function (event) {
