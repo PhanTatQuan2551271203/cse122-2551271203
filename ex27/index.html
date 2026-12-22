@@ -14,7 +14,7 @@
         <section class="row g-7" id="destinations" aria-label="Các địa danh du lịch">
             <div class="sm:col-6 lg:col-4">
                 <article class="card h-100 shadow-sm">
-                    <img src="images/2-son-doong.jpg" class="card-img-top" alt="Khung cảnh bên trong hang Sơn Đoòng">
+                    <img src="images/2-son-doong.jpg" class="card-img-top" alt="Khung cảnh bên trong hang Sơn Đoòng" width="768" height="1024">
                     <div class="card-body">
                         <h5 class="card-title">Hang Sơn Đoòng</h5>
                         <p class="card-text fg-3">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
@@ -28,7 +28,7 @@
 
             <div class="sm:col-6 lg:col-4">
                 <article class="card h-100 shadow-sm">
-                    <img src="images/5-mekong.jpg" class="card-img-top" alt="Chợ nổi miền Tây Nam Bộ">
+                    <img src="images/5-mekong.jpg" class="card-img-top" alt="Chợ nổi miền Tây Nam Bộ" width="1280" height="853">
                     <div class="card-body">
                         <h5 class="card-title">Đồng bằng sông Cửu Long</h5>
                         <p class="card-text fg-3">Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.</p>
@@ -42,7 +42,7 @@
 
             <div class="sm:col-6 lg:col-4">
                 <article class="card h-100 shadow-sm">
-                    <img src="images/6-phong-nha.jpg" class="card-img-top" alt="Thạch nhũ trong động Phong Nha">
+                    <img src="images/6-phong-nha.jpg" class="card-img-top" alt="Thạch nhũ trong động Phong Nha" width="1280" height="763">
                     <div class="card-body">
                         <h5 class="card-title">Động Phong Nha</h5>
                         <p class="card-text fg-3">Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.</p>
@@ -88,11 +88,11 @@
         </div>
     </dialog>
 
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
     <script type="module">
         const md = document.getElementById("md");
         const mdTitle = document.getElementById("mdTitle");
         const mdBody = document.getElementById("mdBody");
+        const buttons = document.querySelectorAll('[data-bs-toggle="dialog"]');
 
         function hienThiChiTiet(button) {
             if (!button) return;
@@ -100,28 +100,30 @@
             mdBody.textContent = button.dataset.info;
         }
 
-        // Cập nhật nội dung khi Bootstrap mở Dialog.
+        // Cập nhật nội dung từ nút mở Dialog của Bootstrap.
         md.addEventListener("show.bs.dialog", function (event) {
             hienThiChiTiet(event.relatedTarget);
         });
-
-        // Dùng Dialog gốc của HTML để vẫn hoạt động khi CDN chưa tải.
-        document.querySelectorAll('[data-bs-toggle="dialog"]').forEach(function (button) {
+        buttons.forEach(function (button) {
             button.addEventListener("click", function () {
                 hienThiChiTiet(button);
-                setTimeout(function () {
-                    if (!md.open) md.showModal();
-                }, 0);
             });
         });
 
-        md.querySelectorAll('[data-bs-dismiss="dialog"]').forEach(function (button) {
-            button.addEventListener("click", function () {
-                setTimeout(function () {
-                    if (md.open) md.close();
-                }, 0);
+        // Chỉ điều khiển Dialog gốc nếu module Bootstrap không tải được.
+        document.getElementById("bootstrap-js").addEventListener("error", function () {
+            buttons.forEach(function (button) {
+                button.addEventListener("click", function () {
+                    if (!md.open) md.showModal();
+                });
             });
-        });
+            md.querySelectorAll('[data-bs-dismiss="dialog"]').forEach(function (button) {
+                button.addEventListener("click", function () {
+                    if (md.open) md.close();
+                });
+            });
+        }, { once: true });
     </script>
+    <script type="module" id="bootstrap-js" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
