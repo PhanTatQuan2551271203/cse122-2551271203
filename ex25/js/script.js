@@ -7,13 +7,7 @@ const manHinhRong = window.matchMedia("(min-width: 1024px)");
 
 }
 
-nutMenu.addEventListener("click", function (event) {
-    event.preventDefault();
-    event.stopPropagation();
-    if (!manHinhRong.matches && !menu.open) {
-        menu.showModal();
-        nutMenu.setAttribute("aria-expanded", "true");
-    }
+
 });
 
 nutDong.addEventListener("click", function (event) {
