@@ -43,5 +43,11 @@
       "#cong-gat",
       "Space"
     ]
+  },
+  "Nút gạt có vai trò switch": {
+    "type": "attribute",
+    "selector": "#cong-gat",
+    "expected": "switch",
+    "name": "role"
   }
 }
