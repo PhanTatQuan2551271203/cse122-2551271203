@@ -25,5 +25,12 @@
     "expected": "true",
     "name": "aria-disabled",
     "click": "[data-page=\"3\"]"
+  },
+  "Kích thước biên": {
+    "type": "css",
+    "selector": ".table-responsive",
+    "expected": "auto",
+    "name": "overflow-x",
+    "width": 375
   }
 }
