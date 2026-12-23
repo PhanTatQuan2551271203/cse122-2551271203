@@ -48,5 +48,11 @@
     "type": "count",
     "selector": ".chapter-card .badge",
     "expected": 4
+  },
+  "Thanh KPI cao 6 px": {
+    "type": "css",
+    "selector": ".stat-grid > div:first-child .progress",
+    "expected": "6px",
+    "name": "height"
   }
 }
