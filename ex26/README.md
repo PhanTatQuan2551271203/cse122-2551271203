@@ -7,6 +7,8 @@
 
 ```text
 ex26/
+├── docs/
+│   └── preview.png
 ├── index.html
 ├── css/
 │   └── style.css
@@ -15,6 +17,10 @@ ex26/
 ├── .gitignore
 └── README.md
 ```
+
+## Giao diện
+
+![Giao diện bài 26](docs/preview.png)
 
 ## Nội dung thực hiện
 
