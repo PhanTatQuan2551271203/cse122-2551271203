@@ -19,5 +19,11 @@
     "type": "text",
     "selector": "main h1",
     "expected": "Khám phá điểm đến"
+  },
+  "Tình huống chính": {
+    "type": "text",
+    "selector": "#t3",
+    "expected": "Trọn gói 4.900.000đ/người (đã bao gồm vé tham quan, khách sạn và xe đưa đón).",
+    "click": "#tab3"
   }
 }
