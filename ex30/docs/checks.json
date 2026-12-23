@@ -40,5 +40,8 @@
       "a[href=\"#bao-cao\"]",
       "Enter"
     ]
+  },
+  "Liên kết sidebar có đích": {
+    "type": "anchors"
   }
 }
