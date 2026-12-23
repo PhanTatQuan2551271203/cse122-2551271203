@@ -4,5 +4,11 @@
   },
   "ID không trùng": {
     "type": "unique-ids"
+  },
+  "Bố cục ở 1280 px": {
+    "type": "css",
+    "selector": ".bo-cuc",
+    "expected": "200px 920px 160px",
+    "name": "grid-template-columns"
   }
 }
