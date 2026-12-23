@@ -45,5 +45,10 @@
     "type": "count",
     "selector": ".plan button[popovertarget]",
     "expected": 3
+  },
+  "Giá Pro là 499 nghìn": {
+    "type": "text",
+    "selector": ".plan.hot .gia strong",
+    "expected": "499"
   }
 }
