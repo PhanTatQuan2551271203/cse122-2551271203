@@ -13,5 +13,10 @@
   "Trang không cuộn ngang ở 375 px": {
     "type": "no-overflow",
     "width": 375
+  },
+  "Nội dung theo đề": {
+    "type": "text",
+    "selector": "#table-title",
+    "expected": "Bảng kết quả học tập"
   }
 }
