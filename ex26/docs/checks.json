@@ -54,5 +54,12 @@
   },
   "Ảnh có mô tả và kích thước": {
     "type": "image-description"
+  },
+  "Màu đặc tả khi máy đặt giao diện tối": {
+    "type": "css",
+    "selector": ".club-card .card-header",
+    "expected": "rgb(0, 173, 89)",
+    "name": "background-color",
+    "scheme": "dark"
   }
 }
