@@ -19,5 +19,12 @@
     "type": "text",
     "selector": "#trang-thai",
     "expected": "Đây là giao diện ở chế độ SÁNG (đang bật)."
+  },
+  "Tình huống chính": {
+    "type": "attribute",
+    "selector": "#cong-gat",
+    "expected": "true",
+    "name": "aria-checked",
+    "click": "#cong-gat"
   }
 }
