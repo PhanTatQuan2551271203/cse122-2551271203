@@ -20,6 +20,8 @@ Trang Hệ thống bài tập Lập trình Web gồm banner trên cùng, menu d�
 
 ```text
 ex21/
+├── docs/
+│   └── preview.png
 ├── index.html
 ├── .gitignore
 ├── README.md
@@ -31,6 +33,10 @@ ex21/
     ├── Qcao01.gif
     └── Qcao02.gif
 ```
+
+## Giao diện
+
+![Giao diện bài 21](docs/preview.png)
 
 ## Hướng dẫn chạy
 
