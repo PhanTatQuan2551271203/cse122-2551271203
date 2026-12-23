@@ -45,5 +45,14 @@
     "type": "count",
     "selector": "input[required][type=\"text\"], input[required][type=\"email\"]",
     "expected": 3
+  },
+  "Ngôn ngữ trang là tiếng Việt": {
+    "type": "attribute",
+    "selector": "html",
+    "expected": "vi",
+    "name": "lang"
+  },
+  "Ảnh có mô tả và kích thước": {
+    "type": "image-description"
   }
 }
