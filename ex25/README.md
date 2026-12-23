@@ -21,6 +21,8 @@ Trang CSE.TLU Travel giới thiệu ba điểm đến: Vịnh Hạ Long, Thác B
 
 ```text
 ex25/
+├── docs/
+│   └── preview.png
 ├── index.html
 ├── .gitignore
 ├── README.md
@@ -33,6 +35,10 @@ ex25/
     ├── 3-thac-ban-gioc.jpg
     └── 4-fansipan.jpg
 ```
+
+## Giao diện
+
+![Giao diện bài 25](docs/preview.png)
 
 ## Hướng dẫn chạy
 
