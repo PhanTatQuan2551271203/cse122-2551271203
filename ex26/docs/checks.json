@@ -40,5 +40,10 @@
       "button[type=\"reset\"]",
       "Enter"
     ]
+  },
+  "Ba trường nhập bắt buộc": {
+    "type": "count",
+    "selector": "input[required][type=\"text\"], input[required][type=\"email\"]",
+    "expected": 3
   }
 }
