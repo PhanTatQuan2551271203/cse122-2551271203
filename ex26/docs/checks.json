@@ -19,5 +19,11 @@
     "type": "text",
     "selector": ".card-header",
     "expected": "Đăng ký Câu lạc bộ Lập trình Web"
+  },
+  "Tình huống chính": {
+    "type": "visible",
+    "selector": "#ketQua",
+    "expected": false,
+    "click": "button[type=\"submit\"]"
   }
 }
