@@ -32,5 +32,15 @@
     "expected": "auto",
     "name": "overflow-x",
     "width": 375
+  },
+  "Thao tác bằng bàn phím": {
+    "type": "attribute",
+    "selector": "[data-page=\"2\"]",
+    "expected": "page",
+    "name": "aria-current",
+    "press": [
+      "[data-page=\"2\"]",
+      "Enter"
+    ]
   }
 }
