@@ -4,5 +4,11 @@
   },
   "ID không trùng": {
     "type": "unique-ids"
+  },
+  "Bố cục ở 1280 px": {
+    "type": "css",
+    "selector": "#cong-gat",
+    "expected": "64px",
+    "name": "width"
   }
 }
