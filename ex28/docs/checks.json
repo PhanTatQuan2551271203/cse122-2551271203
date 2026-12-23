@@ -10,5 +10,9 @@
     "selector": ".carousel-item:first-child img",
     "expected": "360px",
     "name": "height"
+  },
+  "Trang không cuộn ngang ở 375 px": {
+    "type": "no-overflow",
+    "width": 375
   }
 }
