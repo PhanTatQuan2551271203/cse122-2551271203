@@ -33,5 +33,14 @@
     "expected": "rgb(13, 110, 253)",
     "name": "background-color",
     "width": 375
+  },
+  "Ngôn ngữ trang là tiếng Việt": {
+    "type": "attribute",
+    "selector": "html",
+    "expected": "vi",
+    "name": "lang"
+  },
+  "Ảnh có mô tả và kích thước": {
+    "type": "image-description"
   }
 }
