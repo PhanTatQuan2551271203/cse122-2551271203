@@ -32,5 +32,15 @@
     "expected": "360px",
     "name": "height",
     "width": 375
+  },
+  "Thao tác bằng bàn phím": {
+    "type": "attribute",
+    "selector": "#tab2",
+    "expected": "true",
+    "name": "aria-selected",
+    "press": [
+      "#tab2",
+      "Enter"
+    ]
   }
 }
