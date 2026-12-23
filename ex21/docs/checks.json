@@ -10,5 +10,9 @@
     "selector": ".bo-cuc",
     "expected": "200px 920px 160px",
     "name": "grid-template-columns"
+  },
+  "Trang không cuộn ngang ở 375 px": {
+    "type": "no-overflow",
+    "width": 375
   }
 }
