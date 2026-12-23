@@ -19,5 +19,12 @@
     "type": "text",
     "selector": ".hero h1",
     "expected": "Khám phá Việt Nam"
+  },
+  "Tình huống chính": {
+    "type": "visible",
+    "selector": "#menu",
+    "expected": true,
+    "click": ".navbar-toggler",
+    "width": 375
   }
 }
