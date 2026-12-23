@@ -14,20 +14,6 @@
     --bai-chu-tab: #495057;
 }
 
-/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --bai-nen: #151b23;
-        --bai-chu: #e5e7eb;
-        --bai-be-mat: #202935;
-        --bai-vien: #475569;
-        --bai-tieu-de: #93c5fd;
-        --bai-chu-tab: #cbd5e1;
-        --bai-nen-hover: #394657;
-    }
-}
-
 * {
     box-sizing: border-box;
 }
@@ -158,8 +144,8 @@ main h1 {
     background: white;
 }
 
-#trinh .carousel-icon-prev,
-#trinh .carousel-icon-next {
+.bootstrap-css-unavailable #trinh .carousel-icon-prev,
+.bootstrap-css-unavailable #trinh .carousel-icon-next {
     display: block;
     width: .65rem;
     height: .65rem;
@@ -169,7 +155,7 @@ main h1 {
     transform: rotate(135deg);
 }
 
-#trinh .carousel-icon-next {
+.bootstrap-css-unavailable #trinh .carousel-icon-next {
     transform: rotate(-45deg);
 }
 
