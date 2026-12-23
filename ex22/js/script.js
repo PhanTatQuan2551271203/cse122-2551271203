@@ -1,7 +1,7 @@
 const congGat = document.getElementById("cong-gat");
 const trangThai = document.getElementById("trang-thai");
 
-
+// Mặc định giao diện sáng; mỗi lần nhấn sẽ thêm hoặc bỏ class .toi.
 congGat.addEventListener("click", function () {
     const cheDoToi = document.body.classList.toggle("toi");
 

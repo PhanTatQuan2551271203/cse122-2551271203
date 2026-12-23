@@ -138,7 +138,7 @@ body.toi .cong-gat .cham-tron {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    body, .cong-gat, .cham-tron, .the, .the h2, .trang-thai {
+    body, .cong-gat, .cong-gat .cham-tron, .the, .the h2, .trang-thai {
         transition: none;
     }
 }
