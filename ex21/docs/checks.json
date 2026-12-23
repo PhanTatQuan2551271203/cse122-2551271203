@@ -25,5 +25,12 @@
     "selector": "#javascript",
     "expected": true,
     "click": ".menu a[href=\"#javascript\"]"
+  },
+  "Kích thước biên": {
+    "type": "css",
+    "selector": ".bo-cuc",
+    "expected": "375px",
+    "name": "grid-template-columns",
+    "width": 375
   }
 }
