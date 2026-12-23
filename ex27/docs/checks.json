@@ -19,5 +19,11 @@
     "type": "text",
     "selector": "main > h2",
     "expected": "Danh lam thắng cảnh"
+  },
+  "Tình huống chính": {
+    "type": "text",
+    "selector": "#mdTitle",
+    "expected": "Hang Sơn Đoòng",
+    "click": "button[data-title=\"Hang Sơn Đoòng\"]"
   }
 }
