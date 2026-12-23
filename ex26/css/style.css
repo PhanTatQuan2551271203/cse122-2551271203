@@ -17,23 +17,6 @@
     --bai-be-mat: #fff;
 }
 
-/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --bai-nen: #151b23;
-        --bai-chu: #e5e7eb;
-        --bai-be-mat: #202935;
-        --bai-vien: #475569;
-        --bai-vien-input: #64748b;
-        --bai-nen-nut: #394657;
-        --bai-nen-thanh-cong: #173a2b;
-        --bai-vien-thanh-cong: #357a55;
-        --bai-chu-thanh-cong: #b7efcf;
-        --bai-loi: #ff8f99;
-    }
-}
-
 /* Giữ bố cục và màu sắc theo mẫu, kể cả khi CDN chưa tải được. */
 * {
     box-sizing: border-box;
@@ -78,22 +61,22 @@ body {
     padding: 1.5rem;
 }
 
-/* Lưới responsive: 1 cột trên mobile, 2 cột từ 768px. */
-#frmClb {
+/* Lưới dự phòng khi không tải được Bootstrap CSS. */
+.bootstrap-css-unavailable #frmClb {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
     margin: 0;
 }
 
-#frmClb > * {
+.bootstrap-css-unavailable #frmClb > * {
     width: 100%;
     min-width: 0;
     margin: 0;
     padding: 0;
 }
 
-#frmClb > .col-12 {
+.bootstrap-css-unavailable #frmClb > .col-12 {
     grid-column: 1 / -1;
 }
 
@@ -211,11 +194,11 @@ body {
 }
 
 #ketQua.d-none {
-    display: none !important;
+    display: none;
 }
 
 @media (min-width: 768px) {
-    #frmClb {
+    .bootstrap-css-unavailable #frmClb {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
