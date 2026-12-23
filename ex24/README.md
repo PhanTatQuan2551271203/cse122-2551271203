@@ -23,12 +23,18 @@ Nội dung gói Pro ghi Bootstrap 6 theo đề Bài 24 đã cập nhật trên L
 
 ```text
 ex24/
+├── docs/
+│   └── preview.png
 ├── index.html
 ├── .gitignore
 ├── README.md
 └── css/
     └── style.css
 ```
+
+## Giao diện
+
+![Giao diện bài 24](docs/preview.png)
 
 ## Hướng dẫn chạy
 
