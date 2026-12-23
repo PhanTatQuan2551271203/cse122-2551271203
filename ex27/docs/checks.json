@@ -31,5 +31,15 @@
     "selector": "#destinations > div",
     "expected": 2,
     "width": 768
+  },
+  "Thao tác bằng bàn phím": {
+    "type": "attribute",
+    "selector": "details[open] summary",
+    "expected": "accordion-header",
+    "name": "class",
+    "press": [
+      "details:nth-child(2) summary",
+      "Enter"
+    ]
   }
 }
