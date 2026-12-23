@@ -14,19 +14,6 @@
     --bai-lien-ket: #0d6efd;
 }
 
-/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --bai-nen: #151b23;
-        --bai-chu: #e5e7eb;
-        --bai-chu-phu: #aeb9c8;
-        --bai-vien: #475569;
-        --bai-be-mat: #202935;
-        --bai-lien-ket: #93c5fd;
-    }
-}
-
 /* Tinh chỉnh giao diện và dự phòng các lớp cần thiết khi CDN không tải. */
 * {
     box-sizing: border-box;
@@ -71,6 +58,7 @@ body.bg-1 {
 .align-self-start { align-self: flex-start; }
 
 .navbar {
+    container-type: inline-size;
     padding: 8px 0;
     background-color: var(--bai-nhan);
     color: var(--bai-trang);
@@ -90,7 +78,7 @@ body.bg-1 {
     font-weight: bold;
 }
 
-.navbar-toggler {
+.bootstrap-css-unavailable .navbar-toggler {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -102,7 +90,7 @@ body.bg-1 {
     color: var(--bai-trang);
 }
 
-.navbar-toggler-icon {
+.bootstrap-css-unavailable .navbar-toggler-icon {
     display: block;
     width: 23px;
     height: 18px;
@@ -111,7 +99,7 @@ body.bg-1 {
                 linear-gradient(var(--bai-trang), var(--bai-trang)) bottom / 100% 2px no-repeat;
 }
 
-.navbar #menu.drawer {
+.bootstrap-css-unavailable .navbar #menu.drawer {
     position: fixed;
     inset: 0 0 0 auto;
     margin: 0 0 0 auto;
@@ -126,20 +114,20 @@ body.bg-1 {
     overflow: auto;
 }
 
-.navbar #menu.drawer:not([open]) { display: none; }
-.navbar #menu.drawer[open] { display: block; }
-.navbar #menu::backdrop { background: rgba(0, 0, 0, 0.45); }
+.bootstrap-css-unavailable .navbar #menu.drawer:not([open]) { display: none; }
+.bootstrap-css-unavailable .navbar #menu.drawer[open] { display: block; }
+.bootstrap-css-unavailable .navbar #menu::backdrop { background: rgba(0, 0, 0, 0.45); }
 
-.drawer-header {
+.bootstrap-css-unavailable .drawer-header {
     display: flex;
     align-items: center;
     justify-content: space-between;
     margin-bottom: 20px;
 }
 
-.drawer-title { margin: 0; font-size: 20px; }
+.bootstrap-css-unavailable .drawer-title { margin: 0; font-size: 20px; }
 
-.btn-close {
+.bootstrap-css-unavailable .btn-close {
     width: 32px;
     height: 32px;
     border: 0;
@@ -148,13 +136,13 @@ body.bg-1 {
     cursor: pointer;
 }
 
-.btn-close::before {
+.bootstrap-css-unavailable .btn-close::before {
     content: "×";
     font-size: 25px;
     line-height: 1;
 }
 
-.navbar-nav {
+.bootstrap-css-unavailable .navbar-nav {
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -185,14 +173,14 @@ main.container { flex: 1; }
 
 .hero p { margin: 0; }
 
-.row.g-7 {
+.bootstrap-css-unavailable .row.g-7 {
     display: grid;
     grid-template-columns: 1fr;
     gap: 24px;
     margin: 0;
 }
 
-.row.g-7 > * { min-width: 0; padding: 0; width: 100%; }
+.bootstrap-css-unavailable .row.g-7 > * { min-width: 0; padding: 0; width: 100%; }
 
 .card {
     display: flex;
@@ -253,15 +241,17 @@ main.container { flex: 1; }
 footer { font-size: 14px; }
 
 @media (min-width: 768px) {
-    .row.g-7 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .bootstrap-css-unavailable .row.g-7 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-@media (min-width: 1024px) {
-    .navbar .navbar-toggler,
-    .navbar .drawer-header { display: none; }
+@container (min-width: 1024px) {
+    .bootstrap-css-unavailable .navbar-toggler,
+    .bootstrap-css-unavailable .drawer-header {
+        display: none;
+    }
 
-    .navbar #menu.drawer,
-    .navbar #menu.drawer:not([open]) {
+    .bootstrap-css-unavailable .navbar #menu.drawer,
+    .bootstrap-css-unavailable .navbar #menu.drawer:not([open]) {
         display: block;
         position: static;
         width: auto;
@@ -269,23 +259,12 @@ footer { font-size: 14px; }
         margin: 0 0 0 auto;
         padding: 0;
         background: transparent;
-        border: 0;
         overflow: visible;
     }
 
-    .navbar-nav { flex-direction: row; gap: 12px; }
-    /* Căn menu sang phải kể cả khi Bootstrap làm drawer giãn hết cột. */
-    .navbar #menu.drawer .drawer-body {
-        display: flex !important;
-        justify-content: flex-end !important;
-        width: 100%;
-        padding: 0;
-    }
-
-    .navbar #menu.drawer .navbar-nav {
-        margin-inline-start: auto !important;
-        flex: 0 0 auto;
-        justify-content: flex-end;
+    .bootstrap-css-unavailable .navbar-nav {
+        flex-direction: row;
+        gap: 12px;
     }
 }
 

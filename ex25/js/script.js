@@ -1,30 +1,35 @@
-// Dự phòng menu Drawer theo chuẩn dialog khi CDN không tải được.
 const menu = document.getElementById("menu");
 const nutMenu = document.querySelector(".navbar-toggler");
 const nutDong = menu.querySelector(".btn-close");
-const manHinhRong = window.matchMedia("(min-width: 1024px)");
+const thanhDieuHuong = menu.closest(".navbar");
+const lienKetMenu = menu.querySelectorAll(".nav-link");
 
-
+function capNhatTrangThaiMenu() {
+    nutMenu.setAttribute("aria-expanded", String(menu.matches(":modal")));
 }
 
+menu.addEventListener("toggle", capNhatTrangThaiMenu);
+menu.addEventListener("close", capNhatTrangThaiMenu);
 
-});
-
-nutDong.addEventListener("click", function (event) {
-    event.preventDefault();
-    event.stopPropagation();
-    if (menu.open && !manHinhRong.matches) menu.close();
-});
-
-menu.querySelectorAll(".nav-link").forEach(function (link) {
+lienKetMenu.forEach(function (link) {
     link.addEventListener("click", function () {
-        if (!manHinhRong.matches && menu.open) menu.close();
+        if (menu.matches(":modal")) nutDong.click();
     });
 });
 
-menu.addEventListener("close", function () {
-    nutMenu.setAttribute("aria-expanded", "false");
-});
+// Bootstrap điều khiển Drawer khi module CDN tải thành công.
+document.getElementById("bootstrap-js").addEventListener("error", function () {
+    const menuNamNgang = () => parseFloat(getComputedStyle(thanhDieuHuong).width) >= 1024;
 
-manHinhRong.addEventListener("change", capNhatMenu);
-capNhatMenu();
+    nutMenu.addEventListener("click", function () {
+        if (!menuNamNgang() && !menu.open) menu.showModal();
+    });
+
+    nutDong.addEventListener("click", function () {
+        if (menu.matches(":modal")) menu.close();
+    });
+
+    new ResizeObserver(function () {
+        if (menuNamNgang() && menu.matches(":modal")) menu.close();
+    }).observe(thanhDieuHuong);
+}, { once: true });
