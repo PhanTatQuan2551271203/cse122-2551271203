@@ -19,25 +19,6 @@
     --bai-chu-nhan: #4338ca;
 }
 
-/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --bai-nen-dau: #16192d;
-        --bai-nen-cuoi: #0f172a;
-        --bai-be-mat: #1e293b;
-        --bai-chu: #f1f5f9;
-        --bai-chu-nut: #e2e8f0;
-        --bai-chu-quyen-loi: #cbd5e1;
-        --bai-chu-phu: #b4c2d5;
-        --bai-vien: #475569;
-        --bai-nen-nut: #334155;
-        --bai-nhan-nho: #31305e;
-        --bai-chu-nhan: #c4b5fd;
-        --bai-cham-dam: #6366f1;
-    }
-}
-
 * {
     box-sizing: border-box;
 }

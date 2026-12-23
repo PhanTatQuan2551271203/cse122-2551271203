@@ -24,6 +24,7 @@ Nội dung gói Pro ghi Bootstrap 6 theo đề Bài 24 đã cập nhật trên L
 ```text
 ex24/
 ├── index.html
+├── .gitignore
 ├── README.md
 └── css/
     └── style.css
@@ -32,3 +33,21 @@ ex24/
 ## Hướng dẫn chạy
 
 Giải nén vào thư mục ex24 và mở index.html bằng Chrome hoặc Edge hiện đại. Rê chuột lên thẻ để xem hiệu ứng, bấm nút để xem thông báo lựa chọn gói. Không cần cài đặt thư viện hay máy chủ.
+
+## Bảo trì và kiểm thử
+
+- Bảng màu dùng CSS Variables; giữ màu giao diện theo đề khi hệ điều hành đổi chế độ.
+- Có tệp .gitignore để bỏ qua tệp tạm của editor và hệ điều hành.
+
+Các trường hợp nên kiểm tra khi chạy bài bằng trình duyệt:
+
+- Kiểm tra gói Pro nổi bật, ghi Bootstrap 6, cả ba nút thẳng hàng ở đáy.
+- Ở chiều rộng tối đa 768px, lưới còn một cột và không nâng gói Pro.
+
+## Liên hệ
+
+- GitHub: https://github.com/PhanTatQuan2551271203
+
+## Chạy qua máy chủ cục bộ (tùy chọn)
+
+Mở Terminal trong thư mục bài, chạy `python -m http.server 5500`, sau đó mở http://localhost:5500/ trong trình duyệt. Có thể mở trực tiếp index.html nếu không dùng máy chủ.
