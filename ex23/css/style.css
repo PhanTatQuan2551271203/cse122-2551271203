@@ -10,17 +10,6 @@
     --bai-trang: #fff;
 }
 
-/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --bai-nen: #0f172a;
-        --bai-chu: #e2e8f0;
-        --bai-chu-phu: #b4c2d5;
-        --bai-nhan: #60a5fa;
-    }
-}
-
 * {
     box-sizing: border-box;
 }
