@@ -48,5 +48,10 @@
     "selector": "[data-page=\"prev\"]",
     "expected": "true",
     "name": "aria-disabled"
+  },
+  "Điểm thi lại đúng 4.2": {
+    "type": "text",
+    "selector": "tbody tr:nth-child(4) td:nth-last-child(2)",
+    "expected": "4.2"
   }
 }
