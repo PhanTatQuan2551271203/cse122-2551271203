@@ -42,5 +42,8 @@
       "#tab2",
       "Enter"
     ]
+  },
+  "Ảnh trình chiếu đều tải": {
+    "type": "image-resources"
   }
 }
