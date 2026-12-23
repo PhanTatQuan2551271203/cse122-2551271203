@@ -56,5 +56,12 @@
   },
   "Ảnh có mô tả và kích thước": {
     "type": "image-description"
+  },
+  "Màu đặc tả khi máy đặt giao diện tối": {
+    "type": "css",
+    "selector": "#html .menu-con",
+    "expected": "rgb(255, 224, 130)",
+    "name": "background-color",
+    "scheme": "dark"
   }
 }
