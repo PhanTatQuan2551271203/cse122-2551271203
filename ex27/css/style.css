@@ -18,24 +18,6 @@
     --bai-be-mat: #fff;
 }
 
-/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --bai-nen: #151b23;
-        --bai-chu: #e5e7eb;
-        --bai-be-mat: #202935;
-        --bai-chu-phu: #aeb9c8;
-        --bai-vien: #475569;
-        --bai-vien-dialog: #475569;
-        --bai-chu-muc-mo: #dbeafe;
-        --bai-nen-muc-mo: #293d60;
-        --bai-vien-muc-mo: #3b5e91;
-        --bai-nen-nut: #394657;
-        --bai-tieu-de: #ff8492;
-    }
-}
-
 /* Giao diện theo đề và các quy tắc bổ sung khi CDN không tải. */
 * {
     box-sizing: border-box;
@@ -67,14 +49,14 @@ main > h2 {
 }
 
 /* Responsive: 1 cột, 2 cột từ sm, 3 cột từ lg. */
-#destinations {
+.bootstrap-css-unavailable #destinations {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
     margin: 0;
 }
 
-#destinations > div {
+.bootstrap-css-unavailable #destinations > div {
     min-width: 0;
     width: auto;
     padding: 0;
@@ -235,7 +217,6 @@ main > h2 {
 
 #md .btn-close {
     position: relative;
-    background: transparent;
     border: 0;
     width: 2rem;
     height: 2rem;
@@ -244,7 +225,11 @@ main > h2 {
     flex-shrink: 0;
 }
 
-#md .btn-close::before {
+.bootstrap-css-unavailable #md .btn-close {
+    background: transparent;
+}
+
+.bootstrap-css-unavailable #md .btn-close::before {
     content: "×";
     font-size: 1.8rem;
     line-height: 1;
@@ -262,13 +247,13 @@ main > h2 {
 }
 
 @media (min-width: 576px) {
-    #destinations {
+    .bootstrap-css-unavailable #destinations {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
 @media (min-width: 1024px) {
-    #destinations {
+    .bootstrap-css-unavailable #destinations {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
