@@ -26,5 +26,12 @@
     "expected": "true",
     "name": "aria-checked",
     "click": "#cong-gat"
+  },
+  "Kích thước biên": {
+    "type": "css",
+    "selector": "#cong-gat",
+    "expected": "32px",
+    "name": "height",
+    "width": 375
   }
 }
