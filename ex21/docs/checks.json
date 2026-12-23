@@ -41,5 +41,11 @@
       "#html .menu-con a[href=\"#dao-chuoi\"]",
       "Enter"
     ]
+  },
+  "Đủ bốn ảnh đúng tên": {
+    "type": "image-resources"
+  },
+  "Liên kết có đích": {
+    "type": "anchors"
   }
 }
