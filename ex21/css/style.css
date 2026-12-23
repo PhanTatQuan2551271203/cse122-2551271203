@@ -14,19 +14,6 @@
     --bai-tieu-de: #C62828;
 }
 
-/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --bai-nen: #121821;
-        --bai-chu: #e5e7eb;
-        --bai-be-mat: #1c2532;
-        --bai-vien: #455264;
-        --bai-tieu-de: #ff8a80;
-        --bai-menu-con: #5b491f;
-    }
-}
-
 * {
     box-sizing: border-box;
 }
@@ -228,11 +215,5 @@ body {
         flex-wrap: wrap;
         justify-content: center;
         align-items: flex-start;
-    }
-}
-
-@media (prefers-color-scheme: dark) {
-    .khung-noi-dung a {
-        color: #93c5fd;
     }
 }

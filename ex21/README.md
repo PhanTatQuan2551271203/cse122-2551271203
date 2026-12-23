@@ -21,6 +21,7 @@ Trang Hệ thống bài tập Lập trình Web gồm banner trên cùng, menu d�
 ```text
 ex21/
 ├── index.html
+├── .gitignore
 ├── README.md
 ├── css/
 │   └── style.css
@@ -38,3 +39,22 @@ Giải nén vào thư mục ex21, mở index.html bằng Chrome hoặc Edge phi�
 ## Nguồn tài nguyên
 
 Sử dụng ảnh gốc của thư mục Anh/Bai21 trong bộ tài nguyên thực hành và bố cục theo đề trên LMS.
+
+## Bảo trì và kiểm thử
+
+- Bảng màu dùng CSS Variables; giữ màu giao diện theo đề khi hệ điều hành đổi chế độ.
+- Có tệp .gitignore để bỏ qua tệp tạm của editor và hệ điều hành.
+- Ảnh khai báo alt mô tả và kích thước nội tại width/height; CSS vẫn duy trì kích thước hiển thị theo đề.
+
+Các trường hợp nên kiểm tra khi chạy bài bằng trình duyệt:
+
+- Kiểm tra 4 vùng Grid Areas, các ảnh quảng cáo và liên kết menu.
+- Thu nhỏ màn hình để kiểm tra thứ tự banner, menu, nội dung và quảng cáo.
+
+## Liên hệ
+
+- GitHub: https://github.com/PhanTatQuan2551271203
+
+## Chạy qua máy chủ cục bộ (tùy chọn)
+
+Mở Terminal trong thư mục bài, chạy `python -m http.server 5500`, sau đó mở http://localhost:5500/ trong trình duyệt. Có thể mở trực tiếp index.html nếu không dùng máy chủ.
