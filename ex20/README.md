@@ -37,6 +37,8 @@ Trang web trình diễn ảnh hoa hồng và dòng chữ "Special For You" ánh 
 
 ```text
 ex20/
+├── docs/
+│   └── preview.png
 ├── index.html
 ├── .gitignore
 ├── README.md
@@ -47,6 +49,10 @@ ex20/
 └── images/
     └── hoahong.gif
 ```
+
+## Giao diện
+
+![Giao diện bài 20](docs/preview.png)
 
 ## Hướng dẫn chạy
 
