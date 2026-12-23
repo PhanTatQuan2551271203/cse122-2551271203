@@ -19,5 +19,11 @@
     "type": "contains",
     "selector": ".plan.hot .quyen-loi",
     "expected": "Bootstrap 6"
+  },
+  "Tình huống chính": {
+    "type": "visible",
+    "selector": "#pro-info",
+    "expected": true,
+    "click": "button[popovertarget=\"pro-info\"]:not([popovertargetaction])"
   }
 }
