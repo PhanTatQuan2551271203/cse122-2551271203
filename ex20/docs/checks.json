@@ -10,5 +10,9 @@
     "selector": ".khung-anh",
     "expected": "12px",
     "name": "border-top-left-radius"
+  },
+  "Trang không cuộn ngang ở 375 px": {
+    "type": "no-overflow",
+    "width": 375
   }
 }
