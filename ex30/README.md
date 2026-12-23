@@ -7,12 +7,18 @@
 
 ```text
 ex30/
+├── docs/
+│   └── preview.png
 ├── index.html
 ├── css/
 │   └── style.css
 ├── .gitignore
 └── README.md
 ```
+
+## Giao diện
+
+![Giao diện bài 30](docs/preview.png)
 
 ## Nội dung thực hiện
 
