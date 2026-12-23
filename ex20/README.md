@@ -38,6 +38,7 @@ Trang web trình diễn ảnh hoa hồng và dòng chữ "Special For You" ánh 
 ```text
 ex20/
 ├── index.html
+├── .gitignore
 ├── README.md
 ├── css/
 │   └── style.css
@@ -54,3 +55,22 @@ Giải nén vào thư mục ex20, mở index.html bằng Chrome hoặc Edge. Nh�
 ## Nguồn tài nguyên
 
 Ảnh hoa hồng từ bộ tài nguyên Anh/Bai20/hoahong.gif và giao diện dựa trên đề Bài 20 trên LMS.
+
+## Bảo trì và kiểm thử
+
+- Bảng màu dùng CSS Variables; giữ nền tối theo đúng đặc tả.
+- Có tệp .gitignore để bỏ qua tệp tạm của editor và hệ điều hành.
+- Ảnh khai báo alt mô tả và kích thước nội tại width/height; CSS vẫn duy trì kích thước hiển thị theo đề.
+
+Các trường hợp nên kiểm tra khi chạy bài bằng trình duyệt:
+
+- Kiểm tra mặc định Gray và lần lượt bấm 13 nút; mỗi lần chỉ một nút có trạng thái được chọn.
+- Kiểm tra FlipH, FlipV, Wave, Mask và Alpha; dùng Tab/Enter để chọn bằng bàn phím.
+
+## Liên hệ
+
+- GitHub: https://github.com/PhanTatQuan2551271203
+
+## Chạy qua máy chủ cục bộ (tùy chọn)
+
+Mở Terminal trong thư mục bài, chạy `python -m http.server 5500`, sau đó mở http://localhost:5500/ trong trình duyệt. Có thể mở trực tiếp index.html nếu không dùng máy chủ.
