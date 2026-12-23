@@ -19,6 +19,8 @@ Trang minh họa cách chuyển đổi giao diện sáng và tối bằng nút g
 
 ```text
 ex22/
+├── docs/
+│   └── preview.png
 ├── index.html
 ├── .gitignore
 ├── README.md
@@ -27,6 +29,10 @@ ex22/
 └── js/
     └── script.js
 ```
+
+## Giao diện
+
+![Giao diện bài 22](docs/preview.png)
 
 ## Hướng dẫn chạy
 
