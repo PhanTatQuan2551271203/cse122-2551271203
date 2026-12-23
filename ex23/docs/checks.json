@@ -29,5 +29,11 @@
       "body",
       "Tab"
     ]
+  },
+  "Kích thước biên": {
+    "type": "columns",
+    "selector": ".luoi-anh > figure",
+    "expected": 2,
+    "width": 768
   }
 }
