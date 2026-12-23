@@ -25,5 +25,11 @@
     "selector": "#mdTitle",
     "expected": "Hang Sơn Đoòng",
     "click": "button[data-title=\"Hang Sơn Đoòng\"]"
+  },
+  "Kích thước biên": {
+    "type": "columns",
+    "selector": "#destinations > div",
+    "expected": 2,
+    "width": 768
   }
 }
