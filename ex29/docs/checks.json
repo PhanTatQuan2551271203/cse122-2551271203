@@ -18,5 +18,12 @@
     "type": "text",
     "selector": "#table-title",
     "expected": "Bảng kết quả học tập"
+  },
+  "Tình huống chính": {
+    "type": "attribute",
+    "selector": "[data-page=\"next\"]",
+    "expected": "true",
+    "name": "aria-disabled",
+    "click": "[data-page=\"3\"]"
   }
 }
