@@ -31,5 +31,14 @@
     "selector": ".plans > .plan",
     "expected": 1,
     "width": 768
+  },
+  "Thao tác bằng bàn phím": {
+    "type": "visible",
+    "selector": "#starter-info",
+    "expected": true,
+    "press": [
+      "button[popovertarget=\"starter-info\"]:not([popovertargetaction])",
+      "Enter"
+    ]
   }
 }
