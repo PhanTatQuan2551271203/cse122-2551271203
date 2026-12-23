@@ -10,5 +10,9 @@
     "selector": ".sidebar",
     "expected": "230px",
     "name": "width"
+  },
+  "Trang không cuộn ngang ở 375 px": {
+    "type": "no-overflow",
+    "width": 375
   }
 }
