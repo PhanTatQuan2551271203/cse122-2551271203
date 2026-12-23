@@ -19,5 +19,11 @@
     "type": "text",
     "selector": ".dashboard-header h3",
     "expected": "Bảng điều khiển học phần Web"
+  },
+  "Tình huống chính": {
+    "type": "attribute",
+    "selector": ".stat-card .progress[aria-valuenow='78']",
+    "expected": "78",
+    "name": "aria-valuenow"
   }
 }
