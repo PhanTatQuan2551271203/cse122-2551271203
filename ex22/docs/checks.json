@@ -49,5 +49,14 @@
     "selector": "#cong-gat",
     "expected": "switch",
     "name": "role"
+  },
+  "Ngôn ngữ trang là tiếng Việt": {
+    "type": "attribute",
+    "selector": "html",
+    "expected": "vi",
+    "name": "lang"
+  },
+  "Ảnh có mô tả và kích thước": {
+    "type": "image-description"
   }
 }
