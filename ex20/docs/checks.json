@@ -26,5 +26,12 @@
     "expected": "true",
     "name": "aria-pressed",
     "click": "[data-effect=\"wave\"]"
+  },
+  "Kích thước biên": {
+    "type": "css",
+    "selector": ".thanh-nut .active",
+    "expected": "rgb(13, 110, 253)",
+    "name": "background-color",
+    "width": 375
   }
 }
