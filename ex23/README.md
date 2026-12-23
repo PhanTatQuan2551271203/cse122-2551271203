@@ -22,6 +22,8 @@ Trang thư viện ảnh gồm sáu danh thắng Việt Nam. Ảnh được sắp
 
 ```text
 ex23/
+├── docs/
+│   └── preview.png
 ├── index.html
 ├── .gitignore
 ├── README.md
@@ -35,6 +37,10 @@ ex23/
     ├── 5-mekong.jpg
     └── 6-phong-nha.jpg
 ```
+
+## Giao diện
+
+![Giao diện bài 23](docs/preview.png)
 
 ## Hướng dẫn chạy
 
