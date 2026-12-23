@@ -41,5 +41,8 @@
       "details:nth-child(2) summary",
       "Enter"
     ]
+  },
+  "Ảnh ba địa danh đều tải": {
+    "type": "image-resources"
   }
 }
