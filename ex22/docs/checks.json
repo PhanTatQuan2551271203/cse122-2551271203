@@ -33,5 +33,15 @@
     "expected": "32px",
     "name": "height",
     "width": 375
+  },
+  "Thao tác bằng bàn phím": {
+    "type": "attribute",
+    "selector": "#cong-gat",
+    "expected": "true",
+    "name": "aria-checked",
+    "press": [
+      "#cong-gat",
+      "Space"
+    ]
   }
 }
