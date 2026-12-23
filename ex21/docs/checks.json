@@ -32,5 +32,14 @@
     "expected": "375px",
     "name": "grid-template-columns",
     "width": 375
+  },
+  "Thao tác bằng bàn phím": {
+    "type": "visible",
+    "selector": "#dao-chuoi",
+    "expected": true,
+    "press": [
+      "#html .menu-con a[href=\"#dao-chuoi\"]",
+      "Enter"
+    ]
   }
 }
