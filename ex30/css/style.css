@@ -23,23 +23,6 @@
     --bai-be-mat: #fff;
 }
 
-/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --bai-nen: #151b23;
-        --bai-chu: #e5e7eb;
-        --bai-be-mat: #202935;
-        --bai-chu-phu: #aeb9c8;
-        --bai-vien: #475569;
-        --bai-nen-tien-do: #394657;
-        --bai-chu-xanh-la: #5ee09c;
-        --bai-xanh-duong: #93c5fd;
-        --bai-chu-vang: #facc15;
-        --bai-chu-do: #ff8492;
-    }
-}
-
 /* Giao diện Dashboard và các kiểu dự phòng khi CDN không tải. */
 * {
     box-sizing: border-box;
@@ -59,7 +42,7 @@ body > .container-fluid {
     padding: 0;
 }
 
-.dashboard {
+.bootstrap-css-unavailable .dashboard {
     display: flex;
     flex-wrap: nowrap;
     min-height: 100vh;
@@ -101,7 +84,7 @@ body > .container-fluid {
     padding: .6rem .85rem;
     border-radius: .5rem;
     text-decoration: none;
-    color: rgba(255, 255, 255, .6);
+    color: rgba(255, 255, 255, .5);
 }
 
 .sidebar .nav-link.active {
@@ -156,14 +139,14 @@ body > .container-fluid {
 }
 
 /* Lưới 4 thẻ chỉ số tại breakpoint md. */
-.stat-grid {
+.bootstrap-css-unavailable .stat-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
     margin: 0 0 1.5rem;
 }
 
-.stat-grid > div {
+.bootstrap-css-unavailable .stat-grid > div {
     width: auto;
     min-width: 0;
     padding: 0;
@@ -305,7 +288,7 @@ a:focus-visible {
 }
 
 @media (min-width: 768px) {
-    .stat-grid {
+    .bootstrap-css-unavailable .stat-grid {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 }
