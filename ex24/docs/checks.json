@@ -25,5 +25,11 @@
     "selector": "#pro-info",
     "expected": true,
     "click": "button[popovertarget=\"pro-info\"]:not([popovertargetaction])"
+  },
+  "Kích thước biên": {
+    "type": "columns",
+    "selector": ".plans > .plan",
+    "expected": 1,
+    "width": 768
   }
 }
