@@ -50,5 +50,14 @@
     "type": "text",
     "selector": ".plan.hot .gia strong",
     "expected": "499"
+  },
+  "Ngôn ngữ trang là tiếng Việt": {
+    "type": "attribute",
+    "selector": "html",
+    "expected": "vi",
+    "name": "lang"
+  },
+  "Ảnh có mô tả và kích thước": {
+    "type": "image-description"
   }
 }
