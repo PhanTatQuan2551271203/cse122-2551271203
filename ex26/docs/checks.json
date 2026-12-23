@@ -31,5 +31,14 @@
     "selector": "#frmClb > .form-field:nth-child(-n+4)",
     "expected": 1,
     "width": 375
+  },
+  "Thao tác bằng bàn phím": {
+    "type": "visible",
+    "selector": "#ketQua",
+    "expected": false,
+    "press": [
+      "button[type=\"reset\"]",
+      "Enter"
+    ]
   }
 }
