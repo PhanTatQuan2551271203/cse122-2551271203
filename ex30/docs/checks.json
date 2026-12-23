@@ -31,5 +31,14 @@
     "selector": ".stat-grid > div",
     "expected": 1,
     "width": 375
+  },
+  "Thao tác bằng bàn phím": {
+    "type": "visible",
+    "selector": "#bao-cao",
+    "expected": true,
+    "press": [
+      "a[href=\"#bao-cao\"]",
+      "Enter"
+    ]
   }
 }
