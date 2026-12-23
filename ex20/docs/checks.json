@@ -19,5 +19,12 @@
     "type": "text",
     "selector": ".chu-nghe-thuat",
     "expected": "Special For You"
+  },
+  "Tình huống chính": {
+    "type": "attribute",
+    "selector": "[data-effect=\"wave\"]",
+    "expected": "true",
+    "name": "aria-pressed",
+    "click": "[data-effect=\"wave\"]"
   }
 }
