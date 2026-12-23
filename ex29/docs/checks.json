@@ -42,5 +42,11 @@
       "[data-page=\"2\"]",
       "Enter"
     ]
+  },
+  "Trước bị vô hiệu ở trang đầu": {
+    "type": "attribute",
+    "selector": "[data-page=\"prev\"]",
+    "expected": "true",
+    "name": "aria-disabled"
   }
 }
