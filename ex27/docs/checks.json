@@ -44,5 +44,14 @@
   },
   "Ảnh ba địa danh đều tải": {
     "type": "image-resources"
+  },
+  "Ngôn ngữ trang là tiếng Việt": {
+    "type": "attribute",
+    "selector": "html",
+    "expected": "vi",
+    "name": "lang"
+  },
+  "Ảnh có mô tả và kích thước": {
+    "type": "image-description"
   }
 }
