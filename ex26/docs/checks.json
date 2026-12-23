@@ -4,5 +4,11 @@
   },
   "ID không trùng": {
     "type": "unique-ids"
+  },
+  "Bố cục ở 1280 px": {
+    "type": "columns",
+    "selector": "#frmClb > .form-field:nth-child(-n+4)",
+    "expected": 2,
+    "width": 1280
   }
 }
