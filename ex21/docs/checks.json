@@ -19,5 +19,11 @@
     "type": "text",
     "selector": ".banner h1",
     "expected": "Hệ thống bài tập Lập trình Web"
+  },
+  "Tình huống chính": {
+    "type": "visible",
+    "selector": "#javascript",
+    "expected": true,
+    "click": ".menu a[href=\"#javascript\"]"
   }
 }
