@@ -4,5 +4,10 @@
   },
   "ID không trùng": {
     "type": "unique-ids"
+  },
+  "Bố cục ở 1280 px": {
+    "type": "count",
+    "selector": "thead th[scope=col]",
+    "expected": 6
   }
 }
