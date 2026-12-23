@@ -4,5 +4,11 @@
   },
   "ID không trùng": {
     "type": "unique-ids"
+  },
+  "Bố cục ở 1280 px": {
+    "type": "css",
+    "selector": ".carousel-item:first-child img",
+    "expected": "360px",
+    "name": "height"
   }
 }
