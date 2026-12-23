@@ -9,5 +9,9 @@
     "type": "count",
     "selector": "thead th[scope=col]",
     "expected": 6
+  },
+  "Trang không cuộn ngang ở 375 px": {
+    "type": "no-overflow",
+    "width": 375
   }
 }
