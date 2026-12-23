@@ -10,5 +10,9 @@
     "selector": "#destinations > div",
     "expected": 3,
     "width": 1280
+  },
+  "Trang không cuộn ngang ở 375 px": {
+    "type": "no-overflow",
+    "width": 375
   }
 }
