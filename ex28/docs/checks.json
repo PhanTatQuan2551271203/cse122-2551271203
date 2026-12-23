@@ -25,5 +25,12 @@
     "selector": "#t3",
     "expected": "Trọn gói 4.900.000đ/người (đã bao gồm vé tham quan, khách sạn và xe đưa đón).",
     "click": "#tab3"
+  },
+  "Kích thước biên": {
+    "type": "css",
+    "selector": ".carousel-item:first-child img",
+    "expected": "360px",
+    "name": "height",
+    "width": 375
   }
 }
