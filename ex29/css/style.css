@@ -21,24 +21,6 @@
     --bai-be-mat: #fff;
 }
 
-/* Giao diện tối tùy theo cài đặt hệ thống; bố cục không đổi. */
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --bai-nen: #151b23;
-        --bai-chu: #e5e7eb;
-        --bai-be-mat: #202935;
-        --bai-vien: #475569;
-        --bai-vien-bang: #475569;
-        --bai-lien-ket: #93c5fd;
-        --bai-chu-vo-hieu: #aeb9c8;
-        --bai-dong-hover: #334155;
-        --bai-trang-hover: #394657;
-        --bai-dong-le: #283444;
-        --bai-nen-vo-hieu: #2d3846;
-    }
-}
-
 /* Badge vàng dùng chữ tối ở cả hai chế độ. */
 
 /* Bổ sung kiểu trình bày để giữ bố cục khi CDN chưa tải. */

@@ -10,6 +10,7 @@ ex29/
 ├── index.html
 ├── css/
 │   └── style.css
+├── .gitignore
 └── README.md
 ```
 
@@ -31,3 +32,21 @@ ex29/
 
 Đề bài chỉ cung cấp 5 sinh viên mẫu, nên chức năng phân trang minh họa việc thay đổi trang được chọn, không tự thêm dữ liệu ở trang 2 và 3.
 CSS riêng hỗ trợ bố cục cơ bản nếu Bootstrap CDN không tải được.
+
+## Bảo trì và kiểm thử
+
+- Bảng màu dùng CSS Variables; giữ màu giao diện theo đề khi hệ điều hành đổi chế độ.
+- Có tệp .gitignore để bỏ qua tệp tạm của editor và hệ điều hành.
+
+Các trường hợp nên kiểm tra khi chạy bài bằng trình duyệt:
+
+- Kiểm tra 5 dòng dữ liệu và 6 cột; thu nhỏ để kiểm tra cuộn ngang.
+- Bấm 1–3, Trước/Sau, kiểm tra active, aria-current và disabled; phân trang chỉ minh họa vì đề có 5 dòng.
+
+## Liên hệ
+
+- GitHub: https://github.com/PhanTatQuan2551271203
+
+## Chạy qua máy chủ cục bộ (tùy chọn)
+
+Mở Terminal trong thư mục bài, chạy `python -m http.server 5500`, sau đó mở http://localhost:5500/ trong trình duyệt. Có thể mở trực tiếp index.html nếu không dùng máy chủ.
