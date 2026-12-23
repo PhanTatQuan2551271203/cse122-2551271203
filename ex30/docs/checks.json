@@ -43,5 +43,10 @@
   },
   "Liên kết sidebar có đích": {
     "type": "anchors"
+  },
+  "Bốn tiến độ chương": {
+    "type": "count",
+    "selector": ".chapter-card .badge",
+    "expected": 4
   }
 }
