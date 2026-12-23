@@ -1,0 +1,13 @@
+# Tệp tạm của hệ điều hành và trình soạn thảo
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
+node_modules/
+dist/
+.env
+.env.*
