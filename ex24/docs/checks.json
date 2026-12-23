@@ -40,5 +40,10 @@
       "button[popovertarget=\"starter-info\"]:not([popovertargetaction])",
       "Enter"
     ]
+  },
+  "Số nút chọn đúng số gói": {
+    "type": "count",
+    "selector": ".plan button[popovertarget]",
+    "expected": 3
   }
 }
