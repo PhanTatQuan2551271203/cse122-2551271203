@@ -35,5 +35,15 @@
     "selector": ".luoi-anh > figure",
     "expected": 2,
     "width": 768
+  },
+  "Thao tác bằng bàn phím": {
+    "type": "css",
+    "selector": ".o-anh:nth-child(2) img",
+    "expected": "matrix(1.12, 0, 0, 1.12, 0, 0)",
+    "name": "transform",
+    "press": [
+      ".o-anh:first-child",
+      "Tab"
+    ]
   }
 }
